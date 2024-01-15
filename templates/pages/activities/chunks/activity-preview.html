@@ -1,0 +1,17 @@
+{% load i18n %}
+{% load static %}
+
+<div class="activity-item d-flex flex-column {% if not carousel_view %} col-12 col-md-6 col-lg-4 col-xxl-3 pt-3 pb-3{% endif %}">
+    <div class="card flex-grow-1 shadow">
+        <img src="{{ activity.main_picture.url }}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title flex-grow-1 mt-2">{{ activity.title|slice:":40" }}...</h5>
+
+            <div class="text-end mt-4">
+                <a href="{% url 'activities-detail' activity.id %}"
+                   class="link animated-link-underline-left ps-1 pe-1">{% translate 'More' %}
+                    <i class="bi bi-chevron-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>

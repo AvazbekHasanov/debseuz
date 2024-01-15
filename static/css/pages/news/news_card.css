@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;0,700;1,300;1,400;1,600&display=swap");
+a.animated-link-underline-middle {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-middle:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-middle:hover::after {
+  width: 100%;
+  right: 0;
+}
+
+a.animated-link-underline-left {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-left:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+  right: 0;
+}
+a.animated-link-underline-left:after {
+  left: 0;
+  right: auto;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+}
+
+a.link {
+  color: #000;
+  text-decoration: none;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.dropdown-menu {
+  border-color: #2eca6a #FFF #2eca6a #FFF;
+  border-width: 4px 0 4px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.main-header {
+  padding-left: 20px;
+  padding-top: 4px;
+  font-size: 2.6rem;
+  font-weight: 600;
+  border-left: 4px solid #2eca6a;
+}
+
+.carousel .carousel-indicators button {
+  transition: width 0.6s ease-in-out, background-color 0.6s ease;
+  background-color: #FFF;
+  opacity: 1;
+}
+.carousel .carousel-indicators button.active {
+  background-color: #2eca6a;
+  width: 60px;
+}
+
+.news-item .card {
+  padding: 0;
+  margin: 0 10px;
+}
+.news-item .card .additional-data i.bi {
+  color: #2eca6a;
+}
+.news-item .card .additional-data .data {
+  color: #555555;
+}
+.news-item .card .card-title {
+  font-weight: 700;
+}
+.news-item .card .card-text {
+  color: #6c757d;
+}
+
+/*# sourceMappingURL=news_card.css.map */

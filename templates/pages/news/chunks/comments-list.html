@@ -1,0 +1,46 @@
+{% load i18n %}
+<div class="comments pt-5">
+    <h2 class="secondary-header">{% translate 'Comments' %}</h2>
+
+    <div class="separator"></div>
+
+    <div class="comments-list d-flex flex-column">
+        {% for comment in comments %}
+        <div class="comment d-flex">
+            <div>
+                <div class="avatar">{{ comment.name|slice:":1" }}</div>
+            </div>
+            <div class="body">
+                <p class="author">{{ comment.name }}</p>
+
+                <div class="additional-data pe-2">
+                    <i class="bi bi-calendar-fill"></i>
+                    <span class="secondary-text">{{ comment.created_at|date:"d.m.Y" }}</span>
+                </div>
+
+                <p class="primary-text">
+                    {{ comment.content }}
+                </p>
+            </div>
+        </div>
+        {% endfor %}
+{#        <div class="comment d-flex">#}
+{#            <div>#}
+{#                <div class="avatar">A</div>#}
+{#            </div>#}
+{#            <div class="body">#}
+{#                <p class="author">Alex</p>#}
+{##}
+{#                <div class="additional-data pe-2">#}
+{#                    <i class="bi bi-calendar-fill"></i>#}
+{#                    <span class="secondary-text">15.09.2022</span>#}
+{#                </div>#}
+{##}
+{#                <p class="primary-text">#}
+{#                    Vestibulum ullamcorper mauris at ligula. Aliquam lobortis. Phasellus consectetuer#}
+{#                    vestibulum elit.#}
+{#                </p>#}
+{#            </div>#}
+{#        </div>#}
+    </div>
+</div>

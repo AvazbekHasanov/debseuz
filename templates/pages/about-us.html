@@ -1,0 +1,183 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block main %}
+
+    <div class="banner">
+        <img src="{% static 'images/banners/project.jpg' %}" alt="">
+    </div>
+
+    <section class="about-us container editor">
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Project' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Project' %}</p>
+            </div>
+        </div>
+
+        {{ project.content|safe }}
+
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Name of the project:</span> {{ project.title }}#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text d-flex justify-content-start align-items-center">#}
+{#            <span class="important-text">Logo of the project:</span>#}
+{#            <img class="logo" src="{% static 'images/logo.png' %}" alt="DEBSEUz">#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Acronym:</span> MechaUz#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Aim of the project:</span> Development of the undergraduate program of#}
+{#            Mechatronics and robotics based on national priorities and on the basis of the#}
+{#            education-qualification-innovation cycle in higher education through innovative ideas and#}
+{#            digital technologies.#}
+{#        </p>#}
+{#        <hr>#}
+{#        <div class="ordinary-text">#}
+{#            <span class="important-text">Main project outcomes:</span>#}
+{#            <ul class="list ps-4">#}
+{#                <li>ECTS-accredited Bachelors Programme in Mechatronics at 5 universities from Uzbekistan;</li>#}
+{#                <li>12 new Bachelors courses;</li>#}
+{#                <li>Courses for Mechatronics teachers & enginneers (i.e. train the trainers);</li>#}
+{#                <li>6 new mechatronic labs;</li>#}
+{#                <li>5800 students being tought with the new curricula and labs;</li>#}
+{#                <li>31 academic staff trained;</li>#}
+{#                <li>Methodology for university-industry collaboration in Mechatronics;</li>#}
+{#                <li>Training Centre for teachers of special subjects and engineers to use the new laboratory equipment#}
+{#                    and#}
+{#                    Mechatronics Society for promoting research, development and engineering science in the field of#}
+{#                    Mechatronics at Andijan machine-building institute;#}
+{#                </li>#}
+{#                <li>Web platform for online learning & collaboration.</li>#}
+{#            </ul>#}
+{#        </div>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Coordinator: </span>#}
+{#            <a href="https://www.ihu.gr/ucips/" class="link animated-link-underline-left">#}
+{#                International Hellenic University</a>#}
+{#            <span class="secondary-text">(Thessaloniki, Greece)</span>#}
+{#        </p>#}
+{#        <hr>#}
+{#        <div class="ordinary-text">#}
+{#            <span class="important-text">European Partners: </span>#}
+{##}
+{#            <ol>#}
+{#                <li><a class="link animated-link-underline-left" href="https://www.seerc.org/new/" target="_blank"#}
+{#                       rel="noopener">The South-East European Research#}
+{#                    Centre</a> <span class="secondary-text">(Thessaloniki, Greece)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://vilniustech.lt/index.php?lang=2"#}
+{#                       target="_blank" rel="noopener">Vilnius Gediminas#}
+{#                    Technical University</a> <span class="secondary-text">(Vilnius, Lithuania)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://www.liepu.lv/en" target="_blank"#}
+{#                       rel="noopener">Liepāja University</a> <span class="secondary-text">(Liepāja,#}
+{#                    Latvia)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://va.lv/en" target="_blank" rel="noopener">#}
+{#                    Vidzeme#}
+{#                    University of Applied Sciences</a>#}
+{#                    <span class="secondary-text">(Valmiera, Latvia)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://www.ipvc.pt/en/" target="_blank"#}
+{#                       rel="noopener">Polytechnic Institute of Viana do#}
+{#                    Castelo</a>&nbsp;<span class="secondary-text">(Viana do Castelo, Portugal)</span>#}
+{#                </li>#}
+{#            </ol>#}
+{#        </div>#}
+{#        <hr>#}
+{#        <div class="ordinary-text">#}
+{#            <span class="important-text">Partners from Uzbekistan: </span>#}
+{##}
+{#            <ol>#}
+{#                <li><a class="link animated-link-underline-left" href="https://web.andmiedu.uz/en" target="_blank"#}
+{#                       rel="noopener">Andijan machine-building#}
+{#                    institute</a> <span class="secondary-text">(Andijan, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://polito.uz/" target="_blank"#}
+{#                       rel="noopener">Turin#}
+{#                    Polytechnic University in Tashkent</a>#}
+{#                    <span class="secondary-text">(Tashkent, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://www.ferpi.uz/" target="_blank"#}
+{#                       rel="noopener">Fergana Polytechnic Institute</a>#}
+{#                    <span class="secondary-text">(Fergana, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://tuit.uz/en" target="_blank"#}
+{#                       rel="noopener">Tashkent#}
+{#                    University of Information#}
+{#                    Technology</a> <span class="secondary-text">(Tashkent, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://www.qmii.uz/en" target="_blank"#}
+{#                       rel="noopener">Karshi Engineering-Economic#}
+{#                    Institute</a> <span class="secondary-text">(Karshi, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="http://tdtu.uz/en/home-2-2/" target="_blank"#}
+{#                       rel="noopener">Tashkent State Technical#}
+{#                    University</a> <span class="secondary-text">(Tashkent, Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://edu.uz/en" target="_blank"#}
+{#                       rel="noopener">Ministry#}
+{#                    of Higher and Secondary Specialised#}
+{#                    Education System of Uzbekistan</a>&nbsp;<span class="secondary-text">(Tashkent, Uzbekistan)</span>#}
+{#                </li>#}
+{#            </ol>#}
+{#        </div>#}
+{#        <hr>#}
+{#        <div class="ordinary-text">#}
+{#            <span class="important-text">Associated Partners: </span>#}
+{#            <ol>#}
+{#                <li><a class="link animated-link-underline-left" href="https://tdi.uz/en/" target="_blank"#}
+{#                       rel="noopener">State Inspection on Supervision of#}
+{#                    Quality of Education Under the Cabinet of Ministers of the Republic of Uzbekistan</a> <span#}
+{#                        class="secondary-text">(Tashkent,#}
+{#                    Uzbekistan)</span>#}
+{#                </li>#}
+{#                <li><a class="link animated-link-underline-left" href="https://umpt.uz/index.php/en/" target="_blank"#}
+{#                       rel="noopener">"UzAuto Motors PowerTrain"#}
+{#                    Joint Stock Company</a> <span class="secondary-text">(Tashkent, Uzbekistan)</span>#}
+{#                </li>#}
+{#            </ol>#}
+{#        </div>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Duration of the project:</span>#}
+{#            15/11/2019 – 14/10/2023 48 Months#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Project language:</span>#}
+{#            English#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Action specific activities:</span>#}
+{#            Curriculum Development#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Type of project:</span>#}
+{#            National Project#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Budget:</span>#}
+{#            798 695 euros#}
+{#        </p>#}
+{#        <hr>#}
+{#        <p class="ordinary-text">#}
+{#            <span class="important-text">Project number: </span>#}
+{#            609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP#}
+{#        </p>#}
+    </section>
+
+{% endblock %}

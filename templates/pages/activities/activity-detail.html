@@ -1,0 +1,222 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block main %}
+
+    <div class="banner">
+        <img src="{% static 'images/banners/activities.jpg' %}" alt="">
+    </div>
+
+    <section class="activities container">
+
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Activities' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <a class="link animated-link-underline-left"
+                   href="{% url 'activities' %}">{% translate 'Activities' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Activity' %}</p>
+            </div>
+        </div>
+
+        <div class="editor container-md-max">
+            {{ activity.content|safe }}
+            {# Here comes editor content #}
+
+{#            <p class="content-d color-text-a w-100">#}
+{#            </p>#}
+{#            <p style="text-align: left;"><span style="font-size: 14pt; color: rgb(0, 74, 173);"><strong></strong></span>#}
+{#            </p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><strong>Description: </strong>The project coordinator in collaboration#}
+{#                with project partners will ensure proper dissemination of results through the project website,#}
+{#                websites of participating HEIs, conference presentations and other means. The Steering Committee in#}
+{#                collaboration with project participants will set up, administer and monitor a Dissemination Plan. A#}
+{#                project website and special communication platform is developed and brochures, booklets and reports#}
+{#                are published both in English and Uzbek languages, and publications for mass media in Uzbekistan are#}
+{#                prepared. There is an official opening of the project Training Centre at AndMI in Uzbekistan with#}
+{#                guests from ministries and agencies. Final conference on “Development of Continuous Education#}
+{#                Program in Mechatronics” in 2021 will be held by inviting guests from ministries, agencies,#}
+{#                respective industries, public and government entities, EU Embassy representatives and local mass#}
+{#                media.</p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><strong>Tasks:</strong></p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 40px;"><span lang="EN-GB"#}
+{#                                                                                        style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">6.1. Developed and modernized normative and legal documents in Mechatronics are approved and accredited.</span>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 80px;"><strong><span lang="EN-GB"#}
+{#                                                                                                style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">Expected Deliverable/Results/Outcomes: Report</span></strong>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 40px;"><span lang="EN-GB"#}
+{#                                                                                        style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;"><span#}
+{#                    style="color: black;">6.2. Creating a project website at the start of the project in order to support communication and collaboration between all partners involved m</span>aintaining the project website throughout the project lifetime.</span>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 80px;"><strong><span lang="EN-GB"#}
+{#                                                                                                style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">Expected Deliverable/Results/Outcomes: Service/Product</span></strong>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 40px;"><span lang="EN-GB"#}
+{#                                                                                        style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">6.3. Periodically publishing the achieved results in the project website, newspapers, magazines, brochures, and scientific conferences and journals. Reporting the project results at regional, national and international forums. Developing and printing appropriate publicity materials. Printing the project results as a book for dissemination. Appropriate and effective use of Social Media systems.</span>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 80px;"><strong><span lang="EN-GB"#}
+{#                                                                                                style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">Expected Deliverable/Results/Outcomes: Service/Product</span></strong>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 40px;"><span lang="EN-GB"#}
+{#                                                                                        style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">6.4. Workshops, Seminars and Meetings</span>#}
+{#            </p>#}
+{#            <p class="MsoNormal" style="text-align: justify; padding-left: 80px;"><strong><span lang="EN-GB"#}
+{#                                                                                                style="mso-bidi-font-size: 11.0pt; mso-bidi-font-family: Calibri; mso-bidi-theme-font: minor-latin;">Expected Deliverable/Results/Outcomes: Event</span></strong>#}
+{#            </p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><strong>Lead Organisation: </strong>FPI</p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><strong>Duration:</strong> M1 - M48</p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><strong>Participating Organisation:&nbsp;</strong>All partners</p>#}
+{#            <hr>#}
+{#            <p style="text-align: justify;"><span style="font-size: 14pt; color: rgb(0, 74, 173);"><strong>Work Package 6: Deliverable/Results/Outcomes of the Dissemination/Exploitation&nbsp;</strong></span>#}
+{#            </p>#}
+{#            <hr>#}
+{#            <ul>#}
+{#                <li style="list-style-type: none;">#}
+{#                    <ul>#}
+{#                        <li style="text-align: justify;"><a#}
+{#                                href="../../../../../storage/files/peyAvgZMBwquLjmEbfNjfUj2UWizc5SPYuUnBH4Z.pdf"#}
+{#                                target="_blank" rel="noopener">MechaUZ_D.6.0 Dissemination Plan_V.1.0_pdf</a></li>#}
+{#                        <li style="text-align: justify;">#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/6zCgT147MnDuFFc5BfgG7dxfBFQibtGRnYRJEtnI.pdf"#}
+{#                               target="_blank" rel="noopener">MechaUz_D.6.3 The Official Newsletter_1_pdf</a></li>#}
+{#                    </ul>#}
+{#                </li>#}
+{#            </ul>#}
+{#            <hr>#}
+{#            <p><span style="font-size: 14pt; color: rgb(0, 74, 173);"><strong>Work Package 6: Materials of the Dissemination/Exploitation&nbsp;</strong></span>#}
+{#            </p>#}
+{#            <hr>#}
+{#            <p><strong>Logos and templates</strong></p>#}
+{#            <ul>#}
+{#                <li style="list-style-type: none;">#}
+{#                    <ul>#}
+{#                        <li style="list-style-type: none;">#}
+{#                            <ul>#}
+{#                                <li>#}
+{#                                    <a href="../../../../../storage/files/5vCZMmf4krBLngvilf19VyBygxcB6CZesUfqxFe4.png"#}
+{#                                       target="_blank" rel="noopener">Vertical Erasmus+ logo_png</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="../../../../../storage/files/oYm2ngs6Fx1kRJgvrdwISzAUaN4DHzwXJmuUlHYL.png"#}
+{#                                       target="_blank" rel="noopener">Horizontal Erasmus+ logo_png</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="../../../../../storage/files/gwa5o9tu8w2B3kgU95KKhYsD0Yn75LVnU5WE3DWY.png"#}
+{#                                       target="_blank" rel="noopener">MechaUz logo_png</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="../../../../../storage/files/L5ZdTm9SlBNNwm3XzkIhWJDKoogLweBFjqFARbtj.png"#}
+{#                                       target="_blank" rel="noopener">MechaUz logo black_png</a></li>#}
+{#                            </ul>#}
+{#                        </li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/xRGUjsA5p6bBStZa4s2ufiJQ3XEzg0OHZI1WKkjG.pptx"#}
+{#                               target="_blank" rel="noopener">MechaUz_Stend Album_ppt</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/a2Jst4dLVAGNxHvStyA8oIrWwlZPxnbgG7gKhXsz.pptx"#}
+{#                               target="_blank" rel="noopener">MechaUz presentation templates_ppt</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/EgP9ELVMRG4Fq6kR1IazSCQBzgEovpqmZDcEWAKm.docx"#}
+{#                               target="_blank" rel="noopener">MechaUz_Book cover_doc</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/EpEM6QSDi6AV3L3krnHoNnX1m9AaimXWoNuJZy8z.pdf"#}
+{#                               target="_blank" rel="noopener">MechaUz_Logos for items_pdf</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a title="MechaUz Wallpaper"#}
+{#                               href="../../../../../storage/files/4BeptOpdk6SgQmdgVzn69k95kBcHo7jnlCQUgr1s.jpg"#}
+{#                               target="_blank" rel="noopener">MechaUz_Wallpaper_png</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/X9qe2H1FajiDoxuxlylDy0p51Ztm2d3x97TTvQuU.pdf"#}
+{#                               target="_blank" rel="noopener">MechaUz_Equipment label_pdf</a></li>#}
+{#                    </ul>#}
+{#                </li>#}
+{#            </ul>#}
+{#            <hr>#}
+{#            <p><span style="font-size: 14pt; color: rgb(0, 74, 173);"><strong>Work Package 6: Publications of the Dissemination/Exploitation&nbsp;</strong></span>#}
+{#            </p>#}
+{#            <ol>#}
+{#                <li style="list-style-type: none;">#}
+{#                    <ol>#}
+{#                        <li><a href="../../../../../storage/files/bDDQzbeDK7ImPaN3PZhBBsVJkZIeB2TnmXxJx5hv.pdf"#}
+{#                               target="_blank" rel="noopener">Применение Мехатронных Систем в Производственной#}
+{#                            Технике&nbsp;(Erasmus+ MECHAUZ Project). Thomas Thomidis, Anastasios Ntabizas, Usmanova#}
+{#                            Ra`no, Eshev Alibek, Tojiboyev Sukhrobxon, Duarte Alves, Eglė Pastarnokienė,#}
+{#                            Vytautas.Bucinskas, Laura Fisere, Patriks Morevs. ERASMUS+ IN UZBEKISTAN, 2020</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/V2m08kAagi8VH06P8vEatniGLioC3bibWiZjNOFK.pdf"#}
+{#                               target="_blank" rel="noopener">Yangi loyiha egasi. Andijonnoma. #21(19740) 2020-yil#}
+{#                                7-mart</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/gGibsZfMsLY0D3dYwKpHnQViYZZQhjLOW1lv5hHQ.pdf"#}
+{#                               target="_blank" rel="noopener">Xalqaro hamkorlik ta'lim sifatini oshirishga xizmat#}
+{#                                qiladi. Yurt tarovati. #15(46) 2020 yil 20-avgust</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/ww2mZWSb0hWutg7bTYoYwtIIL1usqsVdB9EjdZji.pdf"#}
+{#                               target="_blank" rel="noopener">Фарғона политехника институтида “MechaUz” лойиҳаси#}
+{#                                “Мехатроника ва робототехника” таълим йўналишининг очилишига асос бўлди. Мамуров#}
+{#                                Элдор Турсунович, Турсуналиев Исмоил Эсоналиевич, Ҳусанов Юнусали Юлдашалиевич.#}
+{#                                ERASMUS+ IN UZBEKISTAN, 2021</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/IvSznmXzIAHORWUkyf4jgD4lVdP7OAjgabQjBNmH.pdf"#}
+{#                               target="_blank" rel="noopener">Importance robotics and mechatronics to industry#}
+{#                                revolution. U.R.Khamdamov, H.E.Khujamatov, D.T.Khasanov. ERASMUS+ IN UZBEKISTAN,#}
+{#                                2021</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/Tbp7LJZX0Kpz6h3zWcdj36unRcgqYcrTW9WUSFMR.pdf"#}
+{#                               target="_blank" rel="noopener">Analysis and comparison of mechatronics teaching#}
+{#                                systems in EU and Uzbekistan: towards the development of a bachelor degree in#}
+{#                                Uzbekistan through innovative ideas and digital technology. Maria Drakaki,#}
+{#                                Anastasios Ntabizas , Thomas Thomidis. ERASMUS+ IN UZBEKISTAN, 2021</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/O0jTa9HYGnwMLgwvjW5I2ybULuG3UCs6h3YlILUk.pdf"#}
+{#                               target="_blank" rel="noopener">Инновацион лойиҳа ва янги таълим йўналиши. Фарғона#}
+{#                                ҳақиқати. №1 (24494) 01.01.2021</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/uwr7pS7rctBKMdpjsJYhtHoelytZZ8vm1bcdii9b.pdf"#}
+{#                               target="_blank" rel="noopener">“ROBOT.UZ — 2021”: ТЕХНИКАГА ҚИЗИҚУВЧИ ЁШЛАРНИНГ ЯНГИ#}
+{#                                АВЛОДИНИ КАШФ ЭТМОҚДА. Янги Ўзбекистон №75 13.04.2021</a></li>#}
+{#                        <li>#}
+{#                            <hr>#}
+{#                            <a href="../../../../../storage/files/yQsl7u5n3rgzEcZ7WYPkA7vZoznkPI4URvnEliag.pdf"#}
+{#                               target="_blank" rel="noopener">ANALYSIS AND COMPARISON OF MECHATRONICS TEACHING#}
+{#                                SYSTEMS IN EU AND UZBEKISTAN: TOWARDS THE DEVELOPMENT OF A BACHELOR DEGREE IN#}
+{#                                UZBEKISTAN THROUGH INNOVATIVE IDEAS AND DIGITAL TECHNOLOGY. «YANGI O’ZBEKISTONDA#}
+{#                                ISLOHOTLARNI AMALGA OSHIRISHDA ZAMONAVIY AXBOROT-KOMMUNIKATSIYA TEXNOLOGIYALARIDAN#}
+{#                                FOYDALANISH» mavzusidagi Xalqaro ilmiy-amaliy konferentsiyani ILMIY MAQOLALAR#}
+{#                                TO’PLAMI. 27-29-oktabr, 2021-yil, Andijon, O’zbekiston</a></li>#}
+{#                    </ol>#}
+{#                </li>#}
+{#            </ol>#}
+{#            <p>#}
+{#                <a href="https://wayback.archive-it.org/12090/20210122031341mp_/https://eacea.ec.europa.eu/about-eacea/visual-identity-and-logos-eacea/erasmus-visual-identity-and-logos_en"#}
+{#                   target="_blank" rel="noopener">Erasmus+: Visual identity and logos</a></p>#}
+{#            <p></p>#}
+        </div>
+
+    </section>
+
+{% endblock %}

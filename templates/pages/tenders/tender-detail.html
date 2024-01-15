@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block main %}
+
+    <div class="banner">
+        <img src="{% static 'images/banners/tenders.jpg' %}" alt="">
+    </div>
+
+    <section class="tenders container">
+
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Tenders' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <a class="link animated-link-underline-left" href="{% url 'tenders' %}">{% translate 'Tenders' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Tender' %}</p>
+            </div>
+        </div>
+
+        <div class="tender container-md-max">
+            <h2 class="tender-header pt-3">{{ tender.title }}</h2>
+
+            <div class="editor container-md-max">
+                {# Here comes editor content #}
+                {{ tender.content|safe }}
+{#                <p class="content-d color-text-a w-100">#}
+{#                </p>#}
+{#                <div class="section-title aos-init aos-animate" data-aos="fade-up">#}
+{#                    <p><span style="font-size: 18pt; color: rgb(45, 194, 107);"><strong>KARSHI ENGINEERING-ECONOMICS INSTITUTE ANNOUNCES A TENDER</strong></span>#}
+{#                    </p>#}
+{#                </div>#}
+{#                <p><strong>15.12.2020</strong></p>#}
+{#                <p><strong>Karshi Engineering-Economics Institute (KEEI)&nbsp;announces a tender for the purchase of#}
+{#                    laboratory equipment for the implementation of the project “MechaUz: Modernization of Mechatronics#}
+{#                    and Robotics for Bachelor degree in Uzbekistan through Innovative Ideas and Digital#}
+{#                    Technology”.</strong></p>#}
+{#                <p>About the project. “Modernization of Mechatronics and Robotics for Bachelor degree in Uzbekistan#}
+{#                    through Innovative Ideas and Digital Technology” – (MechaUz) (project number:#}
+{#                    609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP (2019-2121 / 001 - 001)) – is a three-year international#}
+{#                    project funded by the Erasmus+ program for capacity building in higher education in the European#}
+{#                    Union (EU), established in 2019. The aim of the project is to support the development and#}
+{#                    modernization of the Mechatronics and Robotics (MechaUz) Curriculum. The project will create an#}
+{#                    environment for the training of highly qualified specialists in accordance with the labor market and#}
+{#                    in accordance with the best practices of the EU and the Bologna Process.</p>#}
+{#                <p>Tenders should be submitted in English&nbsp;<strong>by Email&nbsp;</strong>to&nbsp;<a#}
+{#                        href="mailto:eshevalibek@gmail.com">eshevalibek@gmail.com</a>&nbsp;&nbsp;not later than#}
+{#                    1<strong>5.0</strong><strong>1.2021&nbsp;</strong>(Tashkent local time).</p>#}
+{#                <p>Download:&nbsp;<a href="https://mecha.uz/client/upload/581108023.docx">Invitation and requirements#}
+{#                    for tender documents MechaUz</a></p>#}
+{#                <p>Source:&nbsp;<a href="https://qmii.uz/en/article/keiaat">https://qmii.uz/en/article/keiaat</a></p>#}
+{#                <p></p>#}
+            </div>
+        </div>
+    </section>
+
+{% endblock %}

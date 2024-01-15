@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load i18n %}
+
+
+{% block main %}
+    <div class="banner">
+        <img src="{% static 'images/banners/results.jpg' %}" alt="">
+    </div>
+
+    <div class="container pt-5 pb-5">
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Results' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Results' %}</p>
+            </div>
+        </div>
+
+        <div class="accordion pb-3  pt-5" id="resultsAccordion">
+            {% for result in results %}
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading{{ forloop.counter }}">
+                        {# Don't forget to change number 1 for further elements #}
+                        <button class="accordion-button collapsed d-flex justify-content-between" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapse{{ forloop.counter }}"
+                                {# Don't forget to change number 1 for further elements #}
+                                aria-expanded="true" aria-controls="collapse{{ forloop.counter }}">
+                            {# Don't forget to change number 1 for further elements #}
+                            <span>{{ result.title }}</span>
+                            <i class="bi bi-chevron-up text-end"></i>
+                        </button>
+                    </h2>
+                    <div id="collapse1" {# Don't forget to change number 1 for further elements #}
+                         class="accordion-collapse collapse" aria-labelledby="heading1"
+                         data-bs-parent="#resultsAccordion">
+                        <div class="accordion-body editor accordion-editor">
+                            {# Here comes content from editor #}
+                            {{ result.content|safe }}
+{#                            <ul>#}
+{#                                <li><a title="file"#}
+{#                                       href="https://mechauz.uz/storage/files/1C1EAytuWdP7NRdLakdYyRq3c7UFZhSgI90C4mwn.pdf"#}
+{#                                       target="_blank" rel="noopener">MechaUz_Tayyorgarlik bo'yicha chora-tadbirlar#}
+{#                                    rejasi_pdf</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="https://mechauz.uz/storage/files/nvm1kCfeXVt8nqSa4o55XdB24Q1UBjc4ma7h4D7n.pdf"#}
+{#                                       target="_blank" rel="noopener">MechaUZ_D.1.1_1.2_O'qitish tizimlarini tahlil#}
+{#                                        qilish#}
+{#                                        va taqqoslash_Yevropa Ittifoqi hamkorlarining tajribasini o'rganish_V.1_pdf</a>#}
+{#                                </li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="https://mechauz.uz/storage/files/7ZbDnBqHVHE6HtSW4bbx42xaFapTSWioYNhksyxc.pdf"#}
+{#                                       target="_blank" rel="noopener">MechaUZ_D.1.3_Mexatronika sohasida tajriba#}
+{#                                        almashish#}
+{#                                        uchun akademik tarmoqni rivojlantirish_V.1_pdf</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="https://mechauz.uz/storage/files/0l3nFO2PKAN1Kz5qjvcTjp9dwJX7sxZjZe11g9Tp.pdf"#}
+{#                                       target="_blank" rel="noopener">MechaUz_O‘quv dasturlarini qiyosiy tahlil#}
+{#                                        qilish_pdf</a></li>#}
+{#                                <li>#}
+{#                                    <hr>#}
+{#                                    <a href="https://mechauz.uz/storage/files/uJmc7GfqLu3Ja5naQpd23riYqYyqs4ctU2sjG840.pdf"#}
+{#                                       target="_blank" rel="noopener">MechaUz_Infografika_pdf</a></li>#}
+{#                            </ul>#}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+
+        </div>
+    </div>
+{% endblock %}

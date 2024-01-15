@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block main %}
+
+    <div class="banner">
+        <img src="{% static 'images/banners/tenders.jpg' %}" alt="">
+    </div>
+
+    <section class="tenders container">
+
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Tenders' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Tenders' %}</p>
+            </div>
+        </div>
+
+        <div class="row">
+            {# For frontend to look good, it's better to have number of items #}
+            {# divisible by 6 (except for the last page, obviously) #}
+            {% for tender in page_obj %}
+                {% include 'pages/tenders/tender-preview.html' %}
+            {% endfor %}
+        </div>
+
+        {% include 'utils/pagination.html' %}
+    </section>
+
+{% endblock %}

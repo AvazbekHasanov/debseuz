@@ -1,0 +1,25 @@
+{% load i18n %}
+{% load custom_tags %}
+<div class="card-item d-flex flex-column col-12 col-md-6 col-lg-4 pt-2 pb-2">
+    <div class="card shadow flex-grow-1">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">{{ meeting.title }}</h5>
+            <p class="card-text flex-grow-1">{{ meeting.description }}</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="pb-2 d-flex flex-column justify-content-start">
+                    <div class="additional-data pe-2">
+                        <i class="bi bi-calendar-fill"></i>
+                        <span class="data">{{ meeting.created_at|date:"d.m.Y" }}</span>
+                    </div>
+                    <div class="additional-data">
+                        <i class="bi bi-person-fill"></i>
+                        <span class="data">{{ meeting.author|format_name }}</span>
+                    </div>
+                </div>
+
+                <a href="{% url 'meetings-detail' meeting.id %}" class="link animated-link-underline-left ps-1 pe-1">{% translate 'More' %}
+                    <i class="bi bi-chevron-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>

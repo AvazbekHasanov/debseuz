@@ -1,0 +1,104 @@
+{% load i18n %}
+{% load static %}
+{% load custom_tags %}
+{% get_current_language as CURRENT_LANGUAGE %}
+{% get_available_languages as AVAILABLE_LANGUAGES %}
+
+<nav class="navbar navbar-expand-xl sticky-top navbar-light bg-white">
+    <div class="container-fluid container-xl">
+
+        <a class="navbar-brand" href="{% url 'index' %}">
+            <img class="navbar-logo" id="logo" src="{% static 'images/logo.png' %}" alt="DEBSEUz">
+        </a>
+
+        <div class="d-flex">
+            <button class="search-button-narrow me-2 btn btn-search" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#searchBar" aria-controls="searchBar">
+                <i class="bi bi-search text-white"></i>
+            </button>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav w-100 justify-content-around">
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'about-us' %}">{% translate 'Project' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'news' %}">{% translate 'News' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'activities' %}">{% translate 'Activities' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'meetings' %}">{% translate 'Meetings' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'tenders' %}">{% translate 'Tenders' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'partners' %}">{% translate 'Partners' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'contact' %}">{% translate 'Contact' %}</a>
+                </li>
+                <li class="nav-item">
+                    <i class="bi bi-chevron-right"></i><a class="nav-link"
+                                                          href="{% url 'results' %}">{% translate 'Results' %}</a>
+                </li>
+
+                <li class="nav-item dropdown languages-choose">
+                    <!-- Current Language Display -->
+                    {% for lang_code, lang_name in AVAILABLE_LANGUAGES %}
+                        {% if lang_code == CURRENT_LANGUAGE %}
+                            <a class="languages-choose nav-link dropdown-toggle d-flex align-items-center" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                {{ lang_name }}
+                                <img class="language-flag ms-2"
+                                     src="{% static 'images/languages/'|add:lang_code|add:'.png' %}"
+                                     alt="{{ lang_code }}">
+                            </a>
+                        {% endif %}
+                    {% endfor %}
+
+                    <!-- Language Options -->
+                    <ul class="dropdown-menu" aria-labelledby="navbarDarkDropdownMenuLink">
+                        {% for lang_code, lang_name in AVAILABLE_LANGUAGES %}
+                            {% if lang_code != CURRENT_LANGUAGE %}
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center justify-content-between"
+                                       href="{% switch_language_url lang_code %}">
+                                        {{ lang_name }}
+                                        <img class="language-flag"
+                                             src="{% static 'images/languages/'|add:lang_code|add:'.png' %}"
+                                             alt="{{ lang_code }}">
+                                    </a>
+                                </li>
+                            {% endif %}
+                        {% endfor %}
+                    </ul>
+                </li>
+
+                <li class="search-button-wide nav-item ms-3">
+                    <button class="btn btn-search" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#searchBar" aria-controls="searchBar">
+                        <i class="bi bi-search text-white"></i>
+                    </button>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>

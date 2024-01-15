@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load i18n %}
+
+
+{% block main %}
+    <div class="banner">
+        <img src="{% static 'images/banners/partners.jpg' %}" alt="">
+    </div>
+
+    <div class="container pt-5 pb-5">
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Partners' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Partners' %}</p>
+            </div>
+        </div>
+
+        <div class="accordion pb-3  pt-5" id="partnersAccordion">
+            {% for partner in partners %}
+                <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed d-flex justify-content-between" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapse{{ forloop.counter }}" {# Don't forget to change number 1 for further elements #}
+                            aria-expanded="true" aria-controls="collapseOne">
+                        <span>{{ partner.title }}</span>
+                        <i class="bi bi-chevron-up text-end"></i>
+                    </button>
+                </h2>
+                <div id="collapse{{ forloop.counter }}" {# Don't forget to change number 1 for further elements #}
+                     class="accordion-collapse collapse" aria-labelledby="headingOne"
+                     data-bs-parent="#partnersAccordion">
+                    <div class="accordion-body editor accordion-editor">
+                        {# Here comes content from editor #}
+                        {{ partner.content|safe }}
+{#                        <img src="https://mechauz.uz/partners-images/L6dK1bpcwBJkCa3ae1FrXSK2gT9d5EQal6gsCAfA.png"#}
+{#                             class="col-md-2 float-md-end mb-3 ms-md-3 img-fluid"#}
+{#                             alt="L6dK1bpcwBJkCa3ae1FrXSK2gT9d5EQal6gsCAfA.png">#}
+{#                        <p></p>#}
+{#                        <p><strong>Partner number:</strong> P1</p>#}
+{#                        <hr>#}
+{#                        <p style="text-align: justify;"><strong>Roles in the project: </strong>IHU has all the#}
+{#                            necessary experience needed along with long established mechanisms to tackle all#}
+{#                            coordination issues. Therefore, IHU will control of all activities, especially leader of#}
+{#                            WP1 and WP7.</p>#}
+{#                        <p style="text-align: justify; padding-left: 40px;">- &nbsp; &nbsp;Have full responsibility#}
+{#                            for ensuring that the action is implemented in accordance with the programme guide and#}
+{#                            Grant Agreement;<br>- &nbsp; &nbsp;Be the intermediary for all communication between the#}
+{#                            partners and the Agency.<br>- &nbsp; &nbsp;Be responsible for supplying all documents#}
+{#                            and information to the Agency, which may be required under the Agreement, in particular#}
+{#                            in relation to the requests for payment.&nbsp;<br>- &nbsp; &nbsp;Request and receive, on#}
+{#                            behalf of the partners, all payments made by the Agency to the bank account as referred#}
+{#                            in the Grant Agreement and distribute the EU grant between partners<br>- &nbsp;Be#}
+{#                            responsible, in the event of audits, checks or evaluations, as described in the#}
+{#                            programme guide and Grant Agreement.<br>- &nbsp;Host the first meetings.<br>- &nbsp;Supervise#}
+{#                            development of comparative analysis of EU and UZ curricula and teaching practice.</p>#}
+{#                        <hr>#}
+{#                        <p><strong>Official web-site of the partner:</strong> <a href="https://www.ihu.gr"#}
+{#                                                                                 target="_blank" rel="noopener">www.ihu.gr</a>#}
+{#                        </p>#}
+{#                        <hr>#}
+{#                        <p><strong>Project web page:</strong> <a href="https://rc.ihu.gr/?page_id=2168"#}
+{#                                                                 target="_blank" rel="noopener">https://rc.ihu.gr/?page_id=2168#</a>#}
+{#                        </p>#}
+{#                        <hr>#}
+{#                        <p style="text-align: center;">#}
+{#                            <iframe src="https://www.youtube.com/embed/83B_NYVkpq0" width="560" height="314"#}
+{#                                    allowfullscreen="allowfullscreen"></iframe>#}
+{#                        </p>#}
+{#                        <p></p>#}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,71 @@
+@use "../utils/constants";
+@use "../utils/base";
+
+footer.footer {
+  background-color: #f3f3f3;
+  padding-top: 40px;
+  margin-top: 60px;
+
+  div.row {
+    > div {
+      padding: 20px 40px;
+    }
+
+    div.about-us {
+      .logo {
+        width: 200px;
+        height: auto;
+      }
+
+      .text {
+        margin: 20px 0;
+        color: constants.$primary_text_color;
+      }
+
+      .contact span {
+        color: constants.$primary_text_color;
+      }
+    }
+
+    div.website-links {
+      h3 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+        font-size: 2rem;
+      }
+
+      .list {
+        margin-top: 1.4rem;
+
+        .list-item {
+          margin: 0.6rem 0;
+
+          i.bi.bi-chevron-right {
+            color: constants.$primary_color
+          }
+        }
+      }
+    }
+
+    div.our-websites {
+      h3 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+        font-size: 2rem;
+      }
+
+      .list {
+        margin-top: 1.4rem;
+
+        .list-item {
+          margin: 0.6rem 0;
+
+          .text {
+            margin: 0;
+            color: constants.$primary_text_color;
+          }
+        }
+      }
+    }
+  }
+}

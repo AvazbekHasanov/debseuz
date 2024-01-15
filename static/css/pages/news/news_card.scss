@@ -1,0 +1,13 @@
+@use "../../utils/constants";
+@use "../../utils/base";
+
+
+.additional-data {
+  i.bi {
+    color: constants.$primary_color;
+  }
+
+  .data {
+    color: constants.$primary_text_color;
+  }
+}

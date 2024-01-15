@@ -1,0 +1,58 @@
+from modeltranslation.admin import TranslationAdmin, admin
+
+from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest
+
+
+@admin.register(News)
+class NewsAdmin(TranslationAdmin):
+    list_display = ('title', 'views', 'created_at')
+    list_filter = ('created_at',)
+
+
+@admin.register(Activity)
+class ActivityAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(Comment)
+class CommentAdmin(admin.ModelAdmin):
+    list_display = ('name', 'email', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('name', 'email')
+
+
+@admin.register(Meeting)
+class MeetingAdmin(TranslationAdmin):
+    list_display = ('title', 'author', 'created_at')
+    list_filter = ('created_at', 'author')
+    search_fields = ('title', 'author')
+
+
+@admin.register(Tender)
+class TenderAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(GalleryItem)
+class GalleryItemAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(EditableContent)
+class EditableContentAdmin(TranslationAdmin):
+    list_display = ('identifier', 'title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('identifier', 'title')
+
+
+@admin.register(FormRequest)
+class FormRequestAdmin(admin.ModelAdmin):
+    list_display = ('name', 'email', 'subject', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('name', 'email', 'subject')

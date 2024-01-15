@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;0,700;1,300;1,400;1,600&display=swap");
+a.animated-link-underline-middle {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-middle:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-middle:hover::after {
+  width: 100%;
+  right: 0;
+}
+
+a.animated-link-underline-left {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-left:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+  right: 0;
+}
+a.animated-link-underline-left:after {
+  left: 0;
+  right: auto;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+}
+
+a.link {
+  color: #000;
+  text-decoration: none;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.dropdown-menu {
+  border-color: #2eca6a #FFF #2eca6a #FFF;
+  border-width: 4px 0 4px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.main-header {
+  padding-left: 20px;
+  padding-top: 4px;
+  font-size: 2.6rem;
+  font-weight: 600;
+  border-left: 4px solid #2eca6a;
+}
+
+.carousel .carousel-indicators button {
+  transition: width 0.6s ease-in-out, background-color 0.6s ease;
+  background-color: #FFF;
+  opacity: 1;
+}
+.carousel .carousel-indicators button.active {
+  background-color: #2eca6a;
+  width: 60px;
+}
+
+.banner {
+  position: relative;
+  display: inline-block;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+.banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.breadcrumbs .divider {
+  margin: 0 0.25rem;
+}
+.breadcrumbs .text {
+  color: #555555;
+  margin: 0;
+}
+
+nav.pagination-container .pagination li.page-item a.page-link {
+  border: 0;
+  color: #000;
+}
+nav.pagination-container .pagination li.page-item a.page-link:hover {
+  background-color: #2eca6a;
+  color: #FFF;
+}
+nav.pagination-container .pagination li.page-item a.page-link:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+}
+nav.pagination-container .pagination li.page-item.active a.page-link {
+  background-color: #2eca6a;
+  color: #FFF;
+}
+nav.pagination-container .pagination li.page-item.disabled a.page-link {
+  color: #6c757d;
+}
+
+.important-text {
+  color: rgb(0, 74, 173);
+  font-weight: 600;
+}
+
+.primary-text {
+  color: #555555;
+}
+
+.secondary-text {
+  color: #6c757d;
+}
+
+.owl-carousel .owl-dots {
+  display: flex;
+  justify-content: center;
+}
+.owl-carousel .owl-dots .owl-dot {
+  transition: width 0.6s ease-in-out, background-color 0.6s ease;
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 30px;
+  height: 3px;
+  margin: 5px;
+}
+
+.owl-carousel .owl-dots .owl-dot.active {
+  background-color: #2eca6a;
+  width: 60px;
+}
+
+.card-item .card {
+  padding: 0;
+  margin: 0 10px;
+}
+.card-item .card .additional-data i.bi {
+  color: #2eca6a;
+}
+.card-item .card .additional-data .data {
+  color: #555555;
+}
+.card-item .card .card-title {
+  font-weight: 700;
+}
+.card-item .card .card-text {
+  color: #6c757d;
+}
+
+/*# sourceMappingURL=news.css.map */

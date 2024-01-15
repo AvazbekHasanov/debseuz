@@ -1,0 +1,14 @@
+@use "../../utils/constants";
+@use "../../utils/base";
+
+.activity-item {
+  .card {
+    .card-body {
+      background-color: #f3f3f3;
+    }
+  }
+}
+
+.owl-dots {
+  padding-top: 20px;
+}

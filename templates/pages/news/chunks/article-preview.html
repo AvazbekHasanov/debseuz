@@ -1,0 +1,28 @@
+{% load i18n %}
+{% load static %}
+
+<div class="card-item d-flex flex-column col-12 col-md-6 col-lg-4 pt-3 pb-3">
+    <div class="card flex-grow-1 m-0 shadow">
+        <img src="{{ news_article.main_picture.url }}" class="card-img-top" alt="...">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">{{ news_article.title }}</h5>
+            <p class="card-text flex-grow-1">{{ news_article.content|safe|slice:":100" }}...</p>
+            <div class="d-flex justify-content-between">
+                <div class="pb-2 d-flex justify-content-start">
+                    <div class="additional-data pe-2">
+                        <i class="bi bi-calendar-fill"></i>
+                        <span class="data">{{ news_article.created_at|date:"d.m.Y" }}</span>
+                    </div>
+                    <div class="additional-data">
+                        <i class="bi bi-eye-fill"></i>
+                        <span class="data">{{ news_article.views }}</span>
+                    </div>
+                </div>
+
+                <a href="{% url 'news-detail' news_article.id %}"
+                   class="link animated-link-underline-left ps-1 pe-1">{% translate 'More' %}
+                    <i class="bi bi-chevron-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>

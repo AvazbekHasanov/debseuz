@@ -1,0 +1,99 @@
+@use "../utils/base";
+@use "../utils/constants";
+@use "news/news_card";
+@use "activities/activity_card";
+@use "meetings/meeting_card";
+@use "tenders/tender-card";
+
+section.main-slider {
+  .carousel-inner {
+    .carousel-item {
+      background-size: cover;
+      background-position: center;
+
+      @media (max-width: 576px) {
+        height: 400px;
+      }
+      /* For tablets */
+      @media (min-width: 577px) and (max-width: 992px) {
+        height: 600px;
+      }
+      /* For desktops and larger screens */
+      @media (min-width: 993px) {
+        height: 80vh;
+      }
+
+      .dark-overlay {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        background-color: #000;
+        opacity: 0.5; /* adjust to make it darker or lighter */
+      }
+
+      img {
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .carousel-caption > h5 {
+        font-weight: 600;
+      }
+    }
+  }
+
+  .carousel-indicators button.active {
+    background-color: constants.$primary_color;
+  }
+
+  button.carousel-control-prev, button.carousel-control-next {
+    width: 50px;
+  }
+}
+
+.view-all-btn {
+  font-size: 1.25rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #FFF;
+  background-color: constants.$primary_color;
+  border: 1px solid constants.$primary_color;
+
+  &:hover {
+    color: constants.$primary_color;
+    background-color: #FFF;
+  }
+}
+
+.owl-stage {
+  display: flex;
+}
+
+.owl-stage-outer {
+  padding: 30px 0;
+  overflow: visible;
+  overflow-x: hidden;
+}
+
+section.partners {
+  .partners-carousel {
+
+    .partner-item {
+      display: flex;
+      align-items: center;
+
+      height: 100%;
+      border: 1px solid rgba(0, 0, 0, .125);
+      border-radius: 0.25rem;
+      padding: 30px;
+
+      transition: transform .2s;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}

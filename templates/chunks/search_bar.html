@@ -1,0 +1,22 @@
+{% load i18n %}
+{% load custom_tags %}
+<div class="offcanvas offcanvas-end" tabindex="-1" id="searchBar" aria-labelledby="searchBarLabel">
+    <div class="offcanvas-header">
+        <h5 id="searchBarLabel">{% translate 'Search' %}</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <form id="search-form" class="search-form input-group mb-3 p-3">
+        {% csrf_token %}
+        <input type="text" name="search" class="form-control" placeholder="Search" aria-label="Search">
+        <div class="input-group-append">
+            <button id="search-button" class="btn" type="button">Search</button>
+        </div>
+    </form>
+
+    <div class="offcanvas-body">
+        <div class="list-group">
+
+        </div>
+    </div>
+</div>

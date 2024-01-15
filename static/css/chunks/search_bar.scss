@@ -1,0 +1,55 @@
+@use "../utils/constants";
+@use "../utils/base";
+
+.search-form {
+  input:focus {
+    border-color: constants.$primary_color;
+    box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+  }
+
+  .btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    background-color: constants.$primary_color;
+    color: #FFF;
+    border: 1px solid constants.$primary_color;
+
+    &:hover {
+      background-color: #FFF;
+      color: constants.$primary_color;
+    }
+  }
+}
+
+.offcanvas {
+  width: 600px;
+
+  .offcanvas-header {
+    padding: 1.4rem 2rem;
+
+    h5 {
+      font-weight: 600;
+      font-size: 2rem;
+      position: relative;
+      margin: 0;
+
+      &::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        height: 3px;
+        width: 70px;
+        background-color: constants.$primary_color;
+      }
+    }
+  }
+
+  .offcanvas-body > .list-group {
+    margin-top: .2rem;
+
+    a.list-group-item h5 {
+      font-weight: 600;
+    }
+  }
+}

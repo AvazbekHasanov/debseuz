@@ -1,0 +1,22 @@
+@use 'tender-card';
+@use "../../utils/constants";
+
+
+.tender {
+  .tender-header {
+    position: relative;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 30px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      height: 4px;
+      width: 120px;
+      background-color: constants.$primary_color;
+    }
+  }
+}

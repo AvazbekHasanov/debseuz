@@ -1,0 +1,23 @@
+.gallery.card {
+  transition: transform 0.2s;
+  border: 0;
+}
+.gallery.card:hover {
+  transform: scale(1.1); /* (110% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+}
+.gallery.card .image-outer {
+  border-radius: 0.25rem;
+  position: relative;
+}
+.gallery.card .image-outer::after {
+  border-radius: 0.25rem;
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+}
+
+/*# sourceMappingURL=gallery_card.css.map */

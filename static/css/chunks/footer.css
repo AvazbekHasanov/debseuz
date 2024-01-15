@@ -1,0 +1,120 @@
+@use url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;0,700;1,300;1,400;1,600&display=swap");
+a.link {
+  color: #000;
+  text-decoration: none;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.dropdown-menu {
+  border-color: #2eca6a #FFF #2eca6a #FFF;
+  border-width: 4px 0 4px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+a.animated-link-underline-middle {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-middle:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-middle:hover::after {
+  width: 100%;
+  right: 0;
+}
+
+a.animated-link-underline-left {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-left:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+  right: 0;
+}
+a.animated-link-underline-left:after {
+  left: 0;
+  right: auto;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+footer.footer {
+  background-color: #f3f3f3;
+  padding-top: 60px;
+  margin-top: 60px;
+}
+footer.footer div.row > div {
+  padding: 0 40px;
+}
+footer.footer div.row div.about-us .logo {
+  width: 200px;
+  height: auto;
+}
+footer.footer div.row div.about-us .text {
+  margin: 20px 0;
+  color: #555555;
+}
+footer.footer div.row div.about-us .contact span {
+  color: #555555;
+}
+footer.footer div.row div.website-links h3 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+footer.footer div.row div.website-links .list {
+  margin-top: 1.4rem;
+}
+footer.footer div.row div.website-links .list .list-item {
+  margin: 0.6rem 0;
+}
+footer.footer div.row div.website-links .list .list-item i.bi.bi-chevron-right {
+  color: #2eca6a;
+}
+footer.footer div.row div.our-websites h3 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+footer.footer div.row div.our-websites .list {
+  margin-top: 1.4rem;
+}
+footer.footer div.row div.our-websites .list .list-item {
+  margin: 0.6rem 0;
+}
+footer.footer div.row div.our-websites .list .list-item .text {
+  margin: 0;
+  color: #555555;
+}
+
+/*# sourceMappingURL=footer.css.map */

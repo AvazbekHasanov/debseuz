@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block main %}
+    <div class="banner">
+        <img src="{% static 'images/banners/news.jpg' %}" alt="">
+    </div>
+
+    <section class="news container">
+
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'News' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <a class="link animated-link-underline-left" href="{% url 'news' %}">{% translate 'News' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Article' %}</p>
+            </div>
+        </div>
+
+        <div class="article container-md-max">
+            <img src="{{ news.main_picture.url }}" alt="">
+
+            <div class="pb-2 d-flex justify-content-start pt-2 pb-2">
+                <div class="additional-data pe-2">
+                    <i class="bi bi-calendar-fill"></i>
+                    <span class="data">{{ news.created_at|date:"d.m.Y" }}</span>
+                </div>
+                <div class="additional-data">
+                    <i class="bi bi-eye-fill"></i>
+                    <span class="data">{{ news.views }}</span>
+                </div>
+            </div>
+            <h2 class="news-header pt-3">{{ news.title }}</h2>
+            <div class="editor">
+
+            {{ news.content|safe }}
+{#                 Here comes editor content #}
+{#                <p>On the second day of the project, an international scientific-practical conference dedicated to the#}
+{#                    results of the project was held on the topic "Mechatronics and robotics: problems and development#}
+{#                    prospects". About 50 professors and industry representatives from prestigious higher education#}
+{#                    institutions of our country and Europe participated in the conference.</p>#}
+{##}
+{#                <img src="{% static 'temp-images/news/2.jpg' %}" alt="">#}
+{##}
+{#                <p>At the opening ceremony of the conference, the rector of the institute, Umid Turdialiyev, made a#}
+{#                    speech,#}
+{#                    saying that in recent years, attention has been paid to the development of the field of mechatronics#}
+{#                    and robotics education based on national priorities and through innovative ideas and digital#}
+{#                    technologies in higher education, and wished success to the participants. The conference continued#}
+{#                    according to the agenda.</p>#}
+{##}
+{#                <img src="{% static 'temp-images/news/3.jpg' %}" alt="">#}
+{##}
+{#                <p>In the second half of the day, the participants of the project demonstrated the works and results of#}
+{#                    each higher education institution within the framework of the project. They held a discussion about#}
+{#                    the#}
+{#                    achieved achievements and issues awaiting solution and discussed a number of urgent tasks.</p>#}
+{##}
+{#                <img src="{% static 'temp-images/news/1.jpg' %}" alt="">#}
+{##}
+{#                <p>At the final stage, the project coordinator presented the action plan necessary for the successful#}
+{#                    completion of the project to all participants.</p>#}
+{##}
+{#                <img src="{% static 'temp-images/news/2.jpg' %}" alt="">#}
+{##}
+{#                <p>The organized conference was widely covered by mass media.</p>#}
+{##}
+{#                <p>Andijan National Broadcasting Company:</p>#}
+{#                <iframe src="https://www.youtube.com/embed/ytMinrHgpzc"#}
+{#                        allowfullscreen="allowfullscreen"></iframe>#}
+{#                <p>#}
+{#                    <a href="https://uza.uz/en/posts/mechatronics-and-robotics-results-of-international-cooperation_526223"#}
+{#                       target="_blank" rel="noopener">National Information Agency of Uzbekistan (www.uza.uz)</a>#}
+{#                </p>#}
+{#                <p>#}
+{#                    <a href="https://edu.uz/en/news/view/5986#gsc.tab=0" target="_blank" rel="noopener">Ministry of#}
+{#                        Higher Education, Science and Innovation of the Republic of Uzbekistan (www.edu.uz)</a>#}
+{#                </p>#}
+            </div>
+
+            <hr>
+
+            <div class="d-flex justify-content-end">
+                <div class="social-links">
+                    <a class="link" href="#">{% translate 'Facebook' %}</a> |
+                    <a class="link" href="#">{% translate 'Youtube' %}</a> |
+                    <a class="link" href="#">{% translate 'Instagram' %}</a> |
+                    <a class="link" href="#">{% translate 'Telegram' %}</a>
+                </div>
+            </div>
+
+            <div class="separator mt-5 mb-5"></div>
+
+            {% include 'pages/news/chunks/comment-form.html' %}
+
+            {% include 'pages/news/chunks/comments-list.html' %}
+        </div>
+    </section>
+
+{% endblock %}

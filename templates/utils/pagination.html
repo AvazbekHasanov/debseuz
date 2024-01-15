@@ -1,0 +1,22 @@
+<nav class="pagination-container d-flex justify-content-center pt-5">
+    <ul class="pagination">
+        <li class="page-item {% if current_page_number == 1 %}disabled{% endif %}">
+            <a class="page-link" href="?page={{ current_page_number|add:"-1" }}" aria-label="Previous">
+                <span aria-hidden="true"><i class="bi bi-chevron-left"></i></span>
+            </a>
+        </li>
+
+        {% for page_number in page_obj.paginator.page_range %}
+            <li class="page-item {% if page_number == current_page_number %}active{% endif %}">
+                <a class="page-link" href="?page={{ page_number }}">{{ page_number }}
+                </a>
+            </li>
+        {% endfor %}
+
+        <li class="page-item {% if current_page_number == page_numbers|last %}disabled{% endif %}">
+            <a class="page-link" href="?page={{ current_page_number|add:"1" }}" aria-label="Next">
+                <span aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+            </a>
+        </li>
+    </ul>
+</nav>

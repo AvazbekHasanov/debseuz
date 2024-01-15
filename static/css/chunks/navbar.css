@@ -1,0 +1,175 @@
+@use url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;0,700;1,300;1,400;1,600&display=swap");
+a.link {
+  color: #000;
+  text-decoration: none;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(46, 202, 106, 0.25);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.dropdown-menu {
+  border-color: #2eca6a #FFF #2eca6a #FFF;
+  border-width: 4px 0 4px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+a.animated-link-underline-middle {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-middle:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-middle:hover::after {
+  width: 100%;
+  right: 0;
+}
+
+a.animated-link-underline-left {
+  position: relative;
+  transition: all 0.5s;
+}
+a.animated-link-underline-left:after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+  right: 0;
+}
+a.animated-link-underline-left:after {
+  left: 0;
+  right: auto;
+}
+a.animated-link-underline-left:hover::after {
+  width: 100%;
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav.navbar {
+  padding: 0;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+}
+nav.navbar ul.navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+  margin: 0.4rem 0;
+  text-align: center;
+}
+nav.navbar ul.navbar-nav .nav-item > i.bi {
+  margin-right: 0.2rem;
+  color: #2eca6a;
+}
+@media (min-width: 1200px) {
+  nav.navbar ul.navbar-nav .nav-item > i.bi {
+    display: none;
+  }
+}
+nav.navbar ul.navbar-nav .nav-item a.nav-link {
+  padding: 0;
+  display: inline;
+  color: #000000;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose) {
+  position: relative;
+  transition: all 0.5s;
+}
+nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 50%;
+  background: #2eca6a;
+  transition: width 0.5s ease, right 0.5s ease;
+}
+nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):hover::after {
+  width: 100%;
+  right: 0;
+}
+@media (max-width: 1200px) {
+  nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose) {
+    position: relative;
+    transition: all 0.5s;
+  }
+  nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    right: 50%;
+    background: #2eca6a;
+    transition: width 0.5s ease, right 0.5s ease;
+  }
+  nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):hover::after {
+    width: 100%;
+    right: 0;
+  }
+  nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):after {
+    left: 0;
+    right: auto;
+  }
+  nav.navbar ul.navbar-nav .nav-item a.nav-link:not(.languages-choose):hover::after {
+    width: 100%;
+  }
+}
+@media (max-width: 1199px) {
+  nav.navbar .search-button-wide {
+    display: none !important;
+  }
+}
+@media (min-width: 1200px) {
+  nav.navbar .search-button-narrow {
+    display: none !important;
+  }
+}
+nav.navbar .btn-search {
+  background-color: #2eca6a;
+  border: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+nav.navbar .navbar-brand img.navbar-logo {
+  width: auto;
+  height: 100px;
+  transition: height 0.3s ease;
+}
+nav.navbar .navbar-brand img.navbar-logo.shrink {
+  height: 80px;
+}
+nav.navbar .languages-choose img.language-flag {
+  width: 35px;
+  height: auto;
+}
+
+/*# sourceMappingURL=navbar.css.map */

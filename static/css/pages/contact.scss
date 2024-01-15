@@ -1,0 +1,11 @@
+@use "../utils/constants";
+
+.links {
+  p {
+    margin: 0;
+  }
+  .icon {
+    color: constants.$primary_text_color;
+    font-size: 3.4rem;
+  }
+}

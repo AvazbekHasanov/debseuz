@@ -1,0 +1,84 @@
+@use "../utils/constants";
+@use "../utils/mixins";
+@use "../utils/base";
+
+$shrink_width: 1200px;
+$shrink_width_before: calc($shrink_width - 1px);
+
+nav.navbar {
+  padding: 0;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+
+  ul.navbar-nav {
+    .nav-item {
+      display: flex;
+      align-items: center;
+      margin: 0.4rem 0;
+      text-align: center;
+
+      > i.bi {
+        margin-right: 0.2rem;
+        color: constants.$primary_color;
+
+        @media (min-width: $shrink_width) {
+          display: none;
+        }
+      }
+
+      a.nav-link {
+        padding: 0;
+        display: inline;
+        color: #000000;
+        font-size: 1.1rem;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+
+        &:not(.languages-choose) {
+          @include mixins.animated-link-underline-middle;
+
+          @media (max-width: $shrink_width) {
+            @include mixins.animated-link-underline-left;
+          }
+        }
+      }
+    }
+  }
+
+  .search-button-wide {
+    @media (max-width: $shrink_width_before) {
+      display: none !important;
+    }
+  }
+
+  .search-button-narrow {
+    @media (min-width: $shrink_width) {
+      display: none !important;
+    }
+  }
+
+  .btn-search {
+    background-color: constants.$primary_color;
+    border: none;
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar-brand img.navbar-logo {
+    width: auto;
+    height: 100px;
+    transition: height 0.3s ease;
+
+    &.shrink {
+      height: 80px;
+    }
+  }
+
+  .languages-choose img.language-flag {
+    width: 35px;
+    height: auto;
+  }
+}

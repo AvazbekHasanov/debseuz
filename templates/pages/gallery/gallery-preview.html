@@ -1,0 +1,12 @@
+{% load static %}
+
+<div class="{% if not carousel_view %} col-12 col-md-6 col-xl-4 col-xxl-4 pt-3 pb-3{% endif %}">
+    <div class="card gallery bg-dark text-white shadow">
+        <div class="image-outer">
+            <img src="{{ item.picture.url }}" class="card-img" alt="...">
+        </div>
+        <div class="card-img-overlay d-flex flex-column justify-content-end">
+            <h5 class="card-title">{{ item.title }}</h5>
+        </div>
+    </div>
+</div>

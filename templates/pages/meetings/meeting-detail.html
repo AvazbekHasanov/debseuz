@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% load static %}
+{% load custom_tags %}
+{% block main %}
+
+    <div class="banner">
+        <img src="{% static 'images/banners/meetings.jpg' %}" alt="">
+    </div>
+
+    <section class="news container">
+
+        <div class="d-flex justify-content-between pt-5 pb-4 align-items-center">
+            <h2 class="main-header">{% translate 'Meetings' %}</h2>
+
+            <div class="breadcrumbs d-flex">
+                <a class="link animated-link-underline-left" href="{% url 'index' %}">{% translate 'Home' %}</a>
+                <span class="divider">/</span>
+                <a class="link animated-link-underline-left" href="{% url 'meetings' %}">{% translate 'Meetings' %}</a>
+                <span class="divider">/</span>
+                <p class="text">{% translate 'Meeting' %}</p>
+            </div>
+        </div>
+
+        <div class="meeting container-md-max">
+            <h2 class="meeting-header pt-3">{{ meeting.title }}</h2>
+
+            <div class="pb-2 d-flex justify-content-start pt-2 pb-2">
+                <div class="additional-data pe-2">
+                    <i class="bi bi-calendar-fill"></i>
+                    <span class="data">{{ meeting.created_at|date:"d.m.Y" }}</span>
+                </div>
+                <div class="additional-data">
+                    <i class="bi bi-person-fill"></i>
+                    <span class="data">{{ meeting.author|format_name }}</span>
+                </div>
+            </div>
+
+            <div class="editor container-md-max">
+                {# Here comes editor content #}
+                {{ meeting.content|safe }}
+{#                <p class="content-d color-text-a w-100">#}
+{#                </p>#}
+{#                <p><img style="display: block; margin-left: auto; margin-right: auto;"#}
+{#                        src="https://mechauz.uz//storage/files/Tb1OhHoSNGsGPq747mubPcF1CULnhUZy8Sslhmza.jpg" alt=""#}
+{#                        width="900" height="509" class="img-fluid rounded"></p>#}
+{#                <hr>#}
+{#                <p><strong>Annexes of the meeting</strong></p>#}
+{#                <ul>#}
+{#                    <li style="list-style-type: none;">#}
+{#                        <ul>#}
+{#                            <li style="color: rgb(52, 73, 94);"><a#}
+{#                                    href="https://mechauz.uz//storage/files/6zXrTgPBOpuqJoFW0oNOt4mITbiKJtKamk1EiWP2.pdf"#}
+{#                                    target="_blank" rel="noopener"><span style="color: rgb(52, 73, 94);">Agenda of meeting_pdf</span></a>#}
+{#                            </li>#}
+{#                            <li style="text-align: justify; color: rgb(52, 73, 94);"><span#}
+{#                                    style="color: rgb(52, 73, 94);"><a style="color: rgb(52, 73, 94);"#}
+{#                                                                       href="https://mechauz.uz//storage/files/aSlJBjxMYQx7dXeN8Gjqr2TYmrYk4vQqPax8Fpmu.pdf"#}
+{#                                                                       target="_blank" rel="noopener">List of participants_pdf</a></span>#}
+{#                            </li>#}
+{#                        </ul>#}
+{#                    </li>#}
+{#                </ul>#}
+{#                <hr>#}
+{#                <p><strong>Meeting presentations</strong></p>#}
+{#                <ul>#}
+{#                    <li style="list-style-type: none;">#}
+{#                        <ul>#}
+{#                            <li style="color: rgb(52, 73, 94);"><span style="color: rgb(52, 73, 94);"><a#}
+{#                                    style="color: rgb(52, 73, 94);"#}
+{#                                    href="https://mechauz.uz//storage/files/GG0p4OrRRMJysdg1bonvCFfSDpGjAt4Wbdan0LTY.pdf"#}
+{#                                    target="_blank" rel="noopener">IPVC_pdf</a></span></li>#}
+{#                            <li style="color: rgb(52, 73, 94);"><span style="color: rgb(52, 73, 94);"><a#}
+{#                                    style="color: rgb(52, 73, 94);" href="https://citin.pt/en/" target="_blank"#}
+{#                                    rel="noopener">Industrial Technology and Innovation Center</a></span></li>#}
+{#                            <li style="color: rgb(52, 73, 94);"><span style="color: rgb(52, 73, 94);"><a#}
+{#                                    style="color: rgb(52, 73, 94);"#}
+{#                                    href="https://mechauz.uz//storage/files/QSXmolryPaeSYqfiRpyB9hNCWviLsbRtq8qK7RHs.pdf"#}
+{#                                    target="_blank"#}
+{#                                    rel="noopener">Current status of the project in Uzbekistan_pdf</a></span></li>#}
+{#                            <li style="color: rgb(52, 73, 94);"><span style="color: rgb(52, 73, 94);"><a#}
+{#                                    style="color: rgb(52, 73, 94);"#}
+{#                                    href="https://mechauz.uz//storage/files/ecMoRjcclQpcB898jpGOhQiwqt8qSHm6rAo1Xrv4.pdf"#}
+{#                                    target="_blank" rel="noopener">Sustainability of the project MechaUz_pdf</a></span>#}
+{#                            </li>#}
+{#                            <li style="color: rgb(52, 73, 94);"><span style="color: rgb(52, 73, 94);"><a#}
+{#                                    style="color: rgb(52, 73, 94);"#}
+{#                                    href="https://mechauz.uz//storage/files/lZICkpUe3mvAjPaFYA5je89ggalFn58O1houHoCi.pdf"#}
+{#                                    target="_blank" rel="noopener">CiTin - Apresentação_pdf</a></span></li>#}
+{#                        </ul>#}
+{#                    </li>#}
+{#                </ul>#}
+            </div>
+        </div>
+    </section>
+
+{% endblock %}
