@@ -3,8 +3,6 @@ from django.contrib.contenttypes.models import ContentType
 from django.db.models import Q
 from django.http import JsonResponse
 from django.shortcuts import render, redirect, get_object_or_404
-from django.views.decorators.csrf import csrf_exempt
-from modeltranslation.translator import translator
 
 from main.forms import CommentForm, ContactForm, SearchForm
 from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent
