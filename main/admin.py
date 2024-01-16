@@ -1,6 +1,7 @@
 from modeltranslation.admin import TranslationAdmin, admin
 
-from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest
+from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest, Partner, \
+    SliderImage
 
 
 @admin.register(News)
@@ -39,6 +40,20 @@ class TenderAdmin(TranslationAdmin):
 
 @admin.register(GalleryItem)
 class GalleryItemAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(Partner)
+class PartnerAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(SliderImage)
+class SliderImageAdmin(TranslationAdmin):
     list_display = ('title', 'created_at')
     list_filter = ('created_at',)
     search_fields = ('title',)

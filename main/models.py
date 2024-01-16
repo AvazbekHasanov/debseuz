@@ -118,6 +118,22 @@ class Tender(BaseModel):
         return f"<Tender (title={self.title!r})>"
 
 
+class Partner(BaseModel):
+    title = models.CharField(max_length=255)
+    content = RichTextField()
+    logo = models.ImageField()
+
+    class Meta:
+        verbose_name = _('Partner')
+        verbose_name_plural = _('Partners')
+
+    def __str__(self):
+        return self.title
+
+    def __repr__(self):
+        return f'<Partner (title={self.title})>'
+
+
 class EditableContent(BaseModel):
     identifier = models.SlugField(_("Identifier"))
     title = models.CharField(_("Title"), max_length=255, blank=True, null=True)
@@ -167,3 +183,19 @@ class FormRequest(BaseModel):
 
     def __repr__(self):
         return f"<FormRequest (name={self.name!r}, email={self.email!r})>"
+
+
+class SliderImage(BaseModel):
+    title = models.CharField(max_length=255)
+    description = models.TextField()
+    picture = models.ImageField()
+
+    class Meta:
+        verbose_name = _('Slider Image')
+        verbose_name_plural = _('Slider Images')
+
+    def __str__(self):
+        return self.title
+
+    def __repr__(self):
+        return f"<SliderImage (title={self.title})>"
