@@ -3,11 +3,9 @@ from django.contrib.contenttypes.models import ContentType
 from django.db.models import Q
 from django.http import JsonResponse
 from django.shortcuts import render, redirect, get_object_or_404
-from django.views.decorators.csrf import csrf_exempt
-from modeltranslation.translator import translator
 
-from main.forms import CommentForm, ContactForm, SearchForm
-from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent
+from main.forms import CommentForm, ContactForm
+from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, Partner, SliderImage
 from main.utils import paginate_queryset
 
 
@@ -17,12 +15,16 @@ def index(request):
     meetings = Meeting.objects.all().order_by('-created_at')[:6]
     tenders = Tender.objects.all().order_by('-created_at')[:6]
     gallery = GalleryItem.objects.all().order_by('-created_at')
+    partners_list = Partner.objects.all().order_by('-created_at')
+    carousel = SliderImage.objects.all().order_by('-created_at')
     context = {
         'news': news,
         'activities': activities,
         'meetings': meetings,
         'tenders': tenders,
         'gallery': gallery,
+        'partners': partners_list,
+        'carousel': carousel,
     }
     return render(request, 'pages/index.html', context)
 
@@ -142,7 +144,7 @@ def tender_detail(request, tender_id):
 
 # Partners
 def partners(request):
-    partners_list = EditableContent.objects.filter(identifier='partner').order_by('-created_at')
+    partners_list = Partner.objects.all().order_by('-created_at')
     context = {
         'partners': partners_list
     }
