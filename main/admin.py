@@ -76,5 +76,7 @@ class FormRequestAdmin(admin.ModelAdmin):
 @admin.register(StaticData)
 class StaticDataAdmin(TranslationAdmin):
     list_display = ('name', 'key', 'value_en', 'value_uz')
+    list_display_links = None
     search_fields = ('name', 'value_en', 'value_uz')
     list_per_page = 200
+    list_editable = ('name', 'value_en', 'value_uz')

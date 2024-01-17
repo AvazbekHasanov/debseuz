@@ -71,13 +71,13 @@
                     <div class="ms-4">
                         <h3>{% translate 'Say Hello' %}</h3>
                         <p>
-                            <span class="secondary-text">Email:</span>
-                            <a class="link" href="mailto:ihu.mechan@gmail.com">
-                                ihu.mechan@gmail.com</a>
+                            <span class="secondary-text">{% translate 'Email' %}:</span>
+                            <a class="link" href="mailto:{{ static_data.email.value }}">
+                                {{ static_data.email.value }}</a>
                         </p>
                         <p>
-                            <span class="secondary-text">Phone:</span>
-                            <a class="link" href="tel:+306976636616">+306976636616</a>
+                            <span class="secondary-text">{% translate 'Phone' %}:</span>
+                            <a class="link" href="tel:{{ static_data.phone1.value }}">{{ static_data.phone1.value }}</a>
                         </p>
                     </div>
                 </div>
@@ -91,16 +91,16 @@
 
 
                         <div class="socials d-flex justify-content-start">
-                            <a class="me-1" href="https://www.youtube.com/" target="_blank">
+                            <a class="me-1" href="{{ static_data.youtube.value }}" target="_blank">
                                 <i class="fab fa-youtube"></i>
                             </a>
-                            <a class="ms-1 me-1" href="https://www.facebook.com/" target="_blank">
+                            <a class="ms-1 me-1" href="{{ static_data.facebook.value }}" target="_blank">
                                 <i class="fab fa-facebook"></i>
                             </a>
-                            <a class="ms-1 me-1" href="https://www.instagram.com/" target="_blank">
+                            <a class="ms-1 me-1" href="{{ static_data.instagram.value }}" target="_blank">
                                 <i class="fab fa-instagram"></i>
                             </a>
-                            <a class="ms-1" href="https://web.telegram.org/" target="_blank">
+                            <a class="ms-1" href="{{ static_data.telegram.value }}" target="_blank">
                                 <i class="fab fa-telegram"></i>
                             </a>
                         </div>
