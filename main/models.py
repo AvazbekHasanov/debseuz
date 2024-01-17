@@ -199,3 +199,19 @@ class SliderImage(BaseModel):
 
     def __repr__(self):
         return f"<SliderImage (title={self.title})>"
+
+
+class StaticData(BaseModel):
+    name = models.CharField(_('Name'), max_length=120)
+    key = models.CharField(_('Key'), max_length=30, primary_key=True)
+    value = models.TextField(_('Value'))
+
+    class Meta:
+        verbose_name = _('Static Data entry')
+        verbose_name_plural = _('Static Data entries')
+
+    def __str__(self):
+        return self.key
+
+    def __repr__(self):
+        return f"<StaticData (key={self.key}, name={self.name})"

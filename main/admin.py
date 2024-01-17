@@ -1,7 +1,7 @@
 from modeltranslation.admin import TranslationAdmin, admin
 
 from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest, Partner, \
-    SliderImage
+    SliderImage, StaticData
 
 
 @admin.register(News)
@@ -71,3 +71,10 @@ class FormRequestAdmin(admin.ModelAdmin):
     list_display = ('name', 'email', 'subject', 'created_at')
     list_filter = ('created_at',)
     search_fields = ('name', 'email', 'subject')
+
+
+@admin.register(StaticData)
+class StaticDataAdmin(TranslationAdmin):
+    list_display = ('name', 'key', 'value_en', 'value_uz')
+    search_fields = ('name', 'value_en', 'value_uz')
+    list_per_page = 200

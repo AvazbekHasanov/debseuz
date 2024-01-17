@@ -1,6 +1,6 @@
 from modeltranslation.translator import TranslationOptions, register
 
-from main.models import News, Activity, Meeting, Tender, EditableContent, GalleryItem, Partner, SliderImage
+from main.models import News, Activity, Meeting, Tender, EditableContent, GalleryItem, Partner, SliderImage, StaticData
 
 
 @register(News)
@@ -41,3 +41,8 @@ class EditableContentTranslationOptions(TranslationOptions):
 @register(GalleryItem)
 class GalleryItemTranslationOptions(TranslationOptions):
     fields = ('title',)
+
+
+@register(StaticData)
+class StaticDataTranslationOptions(TranslationOptions):
+    fields = ('value',)
