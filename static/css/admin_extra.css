@@ -1,0 +1,4 @@
+textarea.mt-field-value-en, textarea.mt-field-value-uz {
+    height: 50px;
+    width: calc(100% - 16px);
+}
