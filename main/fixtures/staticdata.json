@@ -1,0 +1,79 @@
+[
+  {
+    "model": "main.staticdata",
+    "pk": "email",
+    "fields": {
+      "created_at": "2024-01-17T15:20:43.506Z",
+      "name": "Email",
+      "value": "ihu.mechan@gmail.com",
+      "value_uz": "ihu.mechan@gmail.com",
+      "value_en": "ihu.mechan@gmail.com"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "facebook",
+    "fields": {
+      "created_at": "2024-01-17T15:23:35.681Z",
+      "name": "Facebook link",
+      "value": "https://www.facebook.com/",
+      "value_uz": "https://www.facebook.com/",
+      "value_en": "https://www.facebook.com/"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "footer_text",
+    "fields": {
+      "created_at": "2024-01-17T15:21:42.941Z",
+      "name": "Footer text",
+      "value": "This project has been funded with support from the European Commission. This project website reflects the views only of the author, and the Commission cannot be held responsible for any use which may be made of the information contained therein. Capacity-Building projects in the field of Higher Education. Project number: 609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP",
+      "value_uz": "This project has been funded with support from the European Commission. This project website reflects the views only of the author, and the Commission cannot be held responsible for any use which may be made of the information contained therein. Capacity-Building projects in the field of Higher Education. Project number: 609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP",
+      "value_en": "This project has been funded with support from the European Commission. This project website reflects the views only of the author, and the Commission cannot be held responsible for any use which may be made of the information contained therein. Capacity-Building projects in the field of Higher Education. Project number: 609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "instagram",
+    "fields": {
+      "created_at": "2024-01-17T15:23:50.153Z",
+      "name": "Instagram link",
+      "value": "https://www.instagram.com/",
+      "value_uz": "https://www.instagram.com/",
+      "value_en": "https://www.instagram.com/"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "phone1",
+    "fields": {
+      "created_at": "2024-01-17T15:20:18.531Z",
+      "name": "Phone number",
+      "value": "+306976636616",
+      "value_uz": "+306976636616",
+      "value_en": "+306976636616"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "telegram",
+    "fields": {
+      "created_at": "2024-01-17T15:24:04.046Z",
+      "name": "Telegram link",
+      "value": "https://web.telegram.org/",
+      "value_uz": "https://web.telegram.org/",
+      "value_en": "https://web.telegram.org/"
+    }
+  },
+  {
+    "model": "main.staticdata",
+    "pk": "youtube",
+    "fields": {
+      "created_at": "2024-01-17T15:23:11.384Z",
+      "name": "Youtube link",
+      "value": "https://www.youtube.com/",
+      "value_uz": "https://www.youtube.com/",
+      "value_en": "https://www.youtube.com/"
+    }
+  }
+]

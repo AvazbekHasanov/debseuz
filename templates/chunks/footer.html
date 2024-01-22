@@ -7,22 +7,16 @@
                 <img src="{% static 'images/logo.png' %}" alt="DEBSEUz" class="logo">
 
                 <p class="text">
-                    {% blocktranslate %}
-                        This project has been funded with support from the European Commission.
-                        This project website reflects the views only of the author, and the Commission
-                        cannot be held responsible for any use which may be made of the information
-                        contained therein. Capacity-Building projects in the field of Higher Education.
-                        Project number: 609564-EPP-1-2019-1-EL-EPPKA2-CBHE-JP
-                    {% endblocktranslate %}
+                    {{ static_data.footer_text.value }}
                 </p>
 
                 <p class="contact">
                     <span>{% translate 'Phone' %}:</span>
-                    <a class="link" href="tel:+306976636616">+306976636616</a>
+                    <a class="link" href="tel:{{ static_data.phone1.value }}">{{ static_data.phone1.value }}</a>
                 </p>
                 <p class="contact">
                     <span>{% translate 'Email' %}:</span>
-                    <a class="link" href="mailto:ihu.mechan@gmail.com">ihu.mechan@gmail.com</a>
+                    <a class="link" href="mailto:{{ static_data.email.value }}">{{ static_data.email.value }}</a>
                 </p>
             </div>
 
@@ -58,48 +52,48 @@
             </div>
 
             <div class="our-websites col-12 col-md-6 col-lg-4 col-xxl-3">
-                <h3>{% translate 'Our websites' %}</h3>
-
-                <ul class="list">
-                    <li class="list-item">
-                        <p class="text">
-                            <i class="bi bi-chevron-right"></i>
-                            {% translate 'The previous design of the project website' %}
-                        </p>
-                        (<a class="link animated-link-underline-middle" href="https://www.mecha.uz">www.mecha.uz</a>)
-                    </li>
-                    <li class="list-item">
-                        <p class="text">
-                            <i class="bi bi-chevron-right"></i>
-                            {% translate 'Online educational platform of the project' %}
-                        </p>
-                        (<a class="link animated-link-underline-middle"
-                            href="https://www.e-mechauz.uz">www.e-mechauz.uz</a>)
-                    </li>
-                    <li class="list-item">
-                        <p class="text">
-                            <i class="bi bi-chevron-right"></i>
-                            {% translate 'Mechatronics Society website' %}
-                        </p>
-                        (<a class="link animated-link-underline-middle" href="https://society.mechauz.uz">society.mechauz.uz</a>)
-                    </li>
-                </ul>
+{#                <h3>{% translate 'Our websites' %}</h3>#}
+{##}
+{#                <ul class="list">#}
+{#                    <li class="list-item">#}
+{#                        <p class="text">#}
+{#                            <i class="bi bi-chevron-right"></i>#}
+{#                            {% translate 'The previous design of the project website' %}#}
+{#                        </p>#}
+{#                        (<a class="link animated-link-underline-middle" href="https://www.mecha.uz">www.mecha.uz</a>)#}
+{#                    </li>#}
+{#                    <li class="list-item">#}
+{#                        <p class="text">#}
+{#                            <i class="bi bi-chevron-right"></i>#}
+{#                            {% translate 'Online educational platform of the project' %}#}
+{#                        </p>#}
+{#                        (<a class="link animated-link-underline-middle"#}
+{#                            href="https://www.e-mechauz.uz">www.e-mechauz.uz</a>)#}
+{#                    </li>#}
+{#                    <li class="list-item">#}
+{#                        <p class="text">#}
+{#                            <i class="bi bi-chevron-right"></i>#}
+{#                            {% translate 'Mechatronics Society website' %}#}
+{#                        </p>#}
+{#                        (<a class="link animated-link-underline-middle" href="https://society.mechauz.uz">society.mechauz.uz</a>)#}
+{#                    </li>#}
+{#                </ul>#}
             </div>
         </div>
     </div>
 
     <div class="pb-4">
         <div class="socials d-flex justify-content-center">
-            <a class="ms-4" href="https://www.youtube.com/" target="_blank">
+            <a class="ms-4" href="{{ static_data.youtube.value }}" target="_blank">
                 <i class="fab fa-youtube"></i>
             </a>
-            <a class="ms-4" href="https://www.facebook.com/" target="_blank">
+            <a class="ms-4" href="{{ static_data.facebook.value }}" target="_blank">
                 <i class="fab fa-facebook"></i>
             </a>
-            <a class="ms-4" href="https://www.instagram.com/" target="_blank">
+            <a class="ms-4" href="{{ static_data.instagram.value }}" target="_blank">
                 <i class="fab fa-instagram"></i>
             </a>
-            <a class="ms-4" href="https://web.telegram.org/" target="_blank">
+            <a class="ms-4" href="{{ static_data.telegram.value }}" target="_blank">
                 <i class="fab fa-telegram"></i>
             </a>
         </div>

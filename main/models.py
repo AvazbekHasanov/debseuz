@@ -12,7 +12,7 @@ from django.utils.translation import gettext_lazy as _
 class News(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
     content = RichTextField(_("Content"))
-    main_picture = models.ImageField(_("Main Picture"))
+    main_picture = models.ImageField(_("Main Picture"), upload_to='news/')
     views = models.IntegerField(_("Views"), default=0)
 
     class Meta(BaseModel.Meta):
@@ -60,7 +60,7 @@ class Comment(BaseModel):
 class Activity(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
     content = RichTextField(_("Content"))
-    main_picture = models.ImageField(_("Main Picture"))
+    main_picture = models.ImageField(_("Main Picture"), upload_to='activities/')
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Activity")
@@ -118,6 +118,22 @@ class Tender(BaseModel):
         return f"<Tender (title={self.title!r})>"
 
 
+class Partner(BaseModel):
+    title = models.CharField(max_length=255)
+    content = RichTextField()
+    logo = models.ImageField(_('Logo'), upload_to='partner_logos/')
+
+    class Meta:
+        verbose_name = _('Partner')
+        verbose_name_plural = _('Partners')
+
+    def __str__(self):
+        return self.title
+
+    def __repr__(self):
+        return f'<Partner (title={self.title})>'
+
+
 class EditableContent(BaseModel):
     identifier = models.SlugField(_("Identifier"))
     title = models.CharField(_("Title"), max_length=255, blank=True, null=True)
@@ -137,7 +153,7 @@ class EditableContent(BaseModel):
 
 class GalleryItem(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
-    picture = models.ImageField(_("Picture"))
+    picture = models.ImageField(_("Picture"), upload_to='gallery_items/')
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Gallery Item")
@@ -167,3 +183,35 @@ class FormRequest(BaseModel):
 
     def __repr__(self):
         return f"<FormRequest (name={self.name!r}, email={self.email!r})>"
+
+
+class SliderImage(BaseModel):
+    title = models.CharField(_('Title'), max_length=255)
+    description = models.TextField(_('Description'))
+    picture = models.ImageField(_('Picture'), upload_to='slider_images/')
+
+    class Meta:
+        verbose_name = _('Slider Image')
+        verbose_name_plural = _('Slider Images')
+
+    def __str__(self):
+        return self.title
+
+    def __repr__(self):
+        return f"<SliderImage (title={self.title})>"
+
+
+class StaticData(BaseModel):
+    name = models.CharField(_('Name'), max_length=120)
+    key = models.CharField(_('Key'), max_length=30, primary_key=True)
+    value = models.TextField(_('Value'))
+
+    class Meta:
+        verbose_name = _('Static Data entry')
+        verbose_name_plural = _('Static Data entries')
+
+    def __str__(self):
+        return self.key
+
+    def __repr__(self):
+        return f"<StaticData (key={self.key}, name={self.name})"

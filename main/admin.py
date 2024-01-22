@@ -1,6 +1,8 @@
+from django import forms
 from modeltranslation.admin import TranslationAdmin, admin
 
-from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest
+from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest, Partner, \
+    SliderImage, StaticData
 
 
 @admin.register(News)
@@ -44,6 +46,20 @@ class GalleryItemAdmin(TranslationAdmin):
     search_fields = ('title',)
 
 
+@admin.register(Partner)
+class PartnerAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(SliderImage)
+class SliderImageAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
 @admin.register(EditableContent)
 class EditableContentAdmin(TranslationAdmin):
     list_display = ('identifier', 'title', 'created_at')
@@ -56,3 +72,23 @@ class FormRequestAdmin(admin.ModelAdmin):
     list_display = ('name', 'email', 'subject', 'created_at')
     list_filter = ('created_at',)
     search_fields = ('name', 'email', 'subject')
+
+
+@admin.register(StaticData)
+class StaticDataAdmin(TranslationAdmin):
+    list_display = ('name', 'key', 'value_en', 'value_uz')
+    list_display_links = None
+    search_fields = ('name', 'value_en', 'value_uz')
+    list_per_page = 200
+    list_editable = ('name', 'value_en', 'value_uz')
+
+    class Meta:
+        css = {
+            'all': ('css/admin_extra.css',)
+        }
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
