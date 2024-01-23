@@ -6,7 +6,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('main', '0016_staticdata'),
+        ('main', '0017_alter_activity_content_alter_activity_content_en_and_more'),
     ]
 
     operations = [
