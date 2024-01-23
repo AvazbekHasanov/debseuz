@@ -18,7 +18,7 @@ from django.conf import settings
 from django.conf.urls.i18n import i18n_patterns
 from django.conf.urls.static import static
 from django.contrib import admin
-from django.urls import path
+from django.urls import path, include
 
 from main.views import index, about_us, news_list, news_detail, comment, activities_list, activity_detail, \
     meeting_detail, meetings_list, tenders_list, tender_detail, partners, contact, results, gallery, search_items
@@ -52,6 +52,7 @@ urlpatterns = i18n_patterns(
     path('gallery/', gallery, name='gallery'),
 
     path('search/', search_items, name='search_items'),
+    path(r'ckeditor/', include('ckeditor_uploader.urls')),
 )
 
 if settings.DEBUG:

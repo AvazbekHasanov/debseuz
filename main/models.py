@@ -1,4 +1,4 @@
-from ckeditor.fields import RichTextField
+from ckeditor_uploader.fields import RichTextUploadingField
 from django.contrib.contenttypes.fields import GenericForeignKey
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
@@ -11,7 +11,7 @@ from django.utils.translation import gettext_lazy as _
 
 class News(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
-    content = RichTextField(_("Content"))
+    content = RichTextUploadingField(_("Content"))
     main_picture = models.ImageField(_("Main Picture"), upload_to='news/')
     views = models.IntegerField(_("Views"), default=0)
 
@@ -59,7 +59,7 @@ class Comment(BaseModel):
 
 class Activity(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
-    content = RichTextField(_("Content"))
+    content = RichTextUploadingField(_("Content"))
     main_picture = models.ImageField(_("Main Picture"), upload_to='activities/')
 
     class Meta(BaseModel.Meta):
@@ -76,7 +76,7 @@ class Activity(BaseModel):
 
 class Meeting(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
-    content = RichTextField(_("Content"))
+    content = RichTextUploadingField(_("Content"))
     description = models.TextField(_("Description"), max_length=510, blank=True, null=True)
     author = models.CharField(_("Author"), max_length=255)
 
@@ -104,7 +104,7 @@ class Meeting(BaseModel):
 
 class Tender(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
-    content = RichTextField(_("Content"))
+    content = RichTextUploadingField(_("Content"))
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Tender")
@@ -120,7 +120,7 @@ class Tender(BaseModel):
 
 class Partner(BaseModel):
     title = models.CharField(max_length=255)
-    content = RichTextField()
+    content = RichTextUploadingField()
     logo = models.ImageField(_('Logo'), upload_to='partner_logos/')
 
     class Meta:
@@ -137,7 +137,7 @@ class Partner(BaseModel):
 class EditableContent(BaseModel):
     identifier = models.SlugField(_("Identifier"))
     title = models.CharField(_("Title"), max_length=255, blank=True, null=True)
-    content = RichTextField(_("Content"))
+    content = RichTextUploadingField(_("Content"))
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Editable Content")
