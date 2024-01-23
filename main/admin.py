@@ -2,7 +2,7 @@ from django import forms
 from modeltranslation.admin import TranslationAdmin, admin
 
 from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest, Partner, \
-    SliderImage, StaticData
+    SliderImage, StaticData, Banner
 
 
 @admin.register(News)
@@ -78,9 +78,29 @@ class FormRequestAdmin(admin.ModelAdmin):
 class StaticDataAdmin(TranslationAdmin):
     list_display = ('name', 'key', 'value_en', 'value_uz')
     list_display_links = None
-    search_fields = ('name', 'value_en', 'value_uz')
+    search_fields = ('name', 'key', 'value_en', 'value_uz')
     list_per_page = 200
     list_editable = ('name', 'value_en', 'value_uz')
+
+    class Meta:
+        css = {
+            'all': ('css/admin_extra.css',)
+        }
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
+
+
+@admin.register(Banner)
+class BannerAdmin(admin.ModelAdmin):
+    list_display = ('name', 'key', 'image')
+    list_display_links = None
+    search_fields = ('name', 'key')
+    list_per_page = 200
+    list_editable = ('name', 'image')
 
     class Meta:
         css = {

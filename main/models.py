@@ -215,3 +215,19 @@ class StaticData(BaseModel):
 
     def __repr__(self):
         return f"<StaticData (key={self.key}, name={self.name})"
+
+
+class Banner(BaseModel):
+    name = models.CharField(_('Name'), max_length=120)
+    key = models.CharField(_('Key'), max_length=30, primary_key=True)
+    image = models.ImageField(_('Image'), upload_to='banners/')
+
+    class Meta:
+        verbose_name = _('Banner')
+        verbose_name_plural = _('Banners')
+
+    def __str__(self):
+        return self.key
+
+    def __repr__(self):
+        return f"<Banner (key={self.key}, name={self.name})"
