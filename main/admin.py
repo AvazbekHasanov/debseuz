@@ -66,6 +66,12 @@ class EditableContentAdmin(TranslationAdmin):
     list_filter = ('created_at',)
     search_fields = ('identifier', 'title')
 
+    def has_add_permission(self, request):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
+
 
 @admin.register(FormRequest)
 class FormRequestAdmin(admin.ModelAdmin):
