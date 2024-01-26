@@ -37,6 +37,14 @@ def about_us(request):
     return render(request, 'pages/about-us.html', context)
 
 
+def training_center(request):
+    page = EditableContent.objects.filter(identifier='training_center').order_by('-created_at').first()
+    context = {
+        'page': page,
+    }
+    return render(request, 'pages/training-center.html', context)
+
+
 # News
 
 def news_list(request):

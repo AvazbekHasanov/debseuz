@@ -21,7 +21,8 @@ from django.contrib import admin
 from django.urls import path, include
 
 from main.views import index, about_us, news_list, news_detail, comment, activities_list, activity_detail, \
-    meeting_detail, meetings_list, tenders_list, tender_detail, partners, contact, results, gallery, search_items
+    meeting_detail, meetings_list, tenders_list, tender_detail, partners, contact, results, gallery, search_items, \
+    training_center
 
 urlpatterns = i18n_patterns(
     path('admin/', admin.site.urls),
@@ -48,6 +49,8 @@ urlpatterns = i18n_patterns(
     path('contact/', contact, name='contact'),
 
     path('results/', results, name='results'),
+
+    path('training-center/', training_center, name='training-center'),
 
     path('gallery/', gallery, name='gallery'),
 
