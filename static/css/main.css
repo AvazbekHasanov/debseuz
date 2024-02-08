@@ -371,7 +371,6 @@ nav.navbar {
 nav.navbar ul.navbar-nav .nav-item {
   display: flex;
   align-items: center;
-  margin: 0.4rem 0;
   text-align: center;
 }
 nav.navbar ul.navbar-nav .nav-item > i.bi {

@@ -5,7 +5,7 @@
 {% get_available_languages as AVAILABLE_LANGUAGES %}
 
 <nav class="navbar navbar-expand-xl sticky-top navbar-light bg-white">
-    <div class="container-fluid container-xl">
+    <div class="container-fluid container-xl align-items-stretch">
 
         <a class="navbar-brand" href="{% url 'index' %}">
             <img class="navbar-logo" id="logo" src="{% static 'images/logo.png' %}" alt="DEBSEUz">
@@ -23,46 +23,46 @@
             </button>
         </div>
 
-        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-            <ul class="navbar-nav w-100 justify-content-around">
-                <li class="nav-item">
+        <div class="collapse navbar-collapse justify-content-center align-items-stretch" id="navbarNav">
+            <ul class="navbar-nav w-100 justify-content-around flex-wrap">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'about-us' %}">{% translate 'Project' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'news' %}">{% translate 'News' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'activities' %}">{% translate 'Activities' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'meetings' %}">{% translate 'Meetings' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'tenders' %}">{% translate 'Tenders' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'partners' %}">{% translate 'Partners' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'contact' %}">{% translate 'Contact' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'results' %}">{% translate 'Results' %}</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item ps-3 pe-3">
                     <i class="bi bi-chevron-right"></i><a class="nav-link"
                                                           href="{% url 'training-center' %}">{% translate 'Training center' %}</a>
                 </li>
 
-                <li class="nav-item dropdown languages-choose">
+                <li class="nav-item dropdown languages-choose mt-0 mb-0 ps-3 pe-3">
                     <!-- Current Language Display -->
                     {% for lang_code, lang_name in AVAILABLE_LANGUAGES %}
                         {% if lang_code == CURRENT_LANGUAGE %}
@@ -94,7 +94,7 @@
                     </ul>
                 </li>
 
-                <li class="search-button-wide nav-item ms-3">
+                <li class="search-button-wide nav-item ms-3 ps-3 pe-3">
                     <button class="btn btn-search" type="button" data-bs-toggle="offcanvas"
                             data-bs-target="#searchBar" aria-controls="searchBar">
                         <i class="bi bi-search text-white"></i>
