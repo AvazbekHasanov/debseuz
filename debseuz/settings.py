@@ -24,7 +24,7 @@ SECRET_KEY = 'django-insecure-to!=5gtqsplia-dlh+qkvnq(sya#pxmyp%oa6eg6k-a4mdx&3$
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['vps57072.hyperhost.name',
+ALLOWED_HOSTS = ['debseuz.showcase.uz',
                  'localhost:8000',
                  'localhost']
 CSRF_TRUSTED_ORIGINS = ['http://vps57072.hyperhost.name',
