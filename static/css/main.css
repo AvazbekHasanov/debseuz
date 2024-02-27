@@ -198,6 +198,7 @@ nav.pagination-container .pagination li.page-item.disabled a.page-link {
 
 .editor {
   color: #555555;
+  text-align: justify;
 }
 .editor strong {
   color: #000;
