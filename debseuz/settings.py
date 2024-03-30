@@ -149,3 +149,9 @@ MODELTRANSLATION_FALLBACK_LANGUAGES = {
 }
 
 LOCALE_PATHS = (BASE_DIR / 'locale',)
+
+CKEDITOR_CONFIGS = {
+    'default': {
+        'extraAllowedContent': 'iframe[*]; div[*]; hr[*]; iframe; div; hr',
+    },
+}
