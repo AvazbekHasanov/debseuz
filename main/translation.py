@@ -1,6 +1,7 @@
 from modeltranslation.translator import TranslationOptions, register
 
-from main.models import News, Activity, Meeting, Tender, EditableContent, GalleryItem, Partner, SliderImage, StaticData
+from main.models import News, Activity, Meeting, Tender, EditableContent, GalleryItem, Partner, SliderImage, StaticData, \
+    Result
 
 
 @register(News)
@@ -25,6 +26,11 @@ class TenderTranslationOptions(TranslationOptions):
 
 @register(Partner)
 class PartnerTranslationOptions(TranslationOptions):
+    fields = ('title', 'content',)
+
+
+@register(Result)
+class ResultTranslationOptions(TranslationOptions):
     fields = ('title', 'content',)
 
 

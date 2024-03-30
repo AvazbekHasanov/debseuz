@@ -5,7 +5,8 @@ from django.http import JsonResponse
 from django.shortcuts import render, redirect, get_object_or_404
 
 from main.forms import CommentForm, ContactForm
-from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, Partner, SliderImage
+from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, Partner, SliderImage, \
+    Result
 from main.utils import paginate_queryset
 
 
@@ -172,7 +173,7 @@ def contact(request):
 
 # Results
 def results(request):
-    results_list = EditableContent.objects.filter(identifier='result').order_by('-created_at')
+    results_list = Result.objects.all().order_by('-created_at')
     context = {
         'results': results_list
     }

@@ -2,6 +2,7 @@ from ckeditor_uploader.fields import RichTextUploadingField
 from django.contrib.contenttypes.fields import GenericForeignKey
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
+from django.urls import reverse
 from django.utils.text import slugify
 
 from main.base_model import BaseModel
@@ -35,6 +36,9 @@ class News(BaseModel):
             'id': self.id,
             'url': slugify(self._meta.verbose_name_plural),
         }
+
+    def get_absolute_url(self):
+        return reverse('news-detail', args=[self.pk])
 
 
 class Comment(BaseModel):
@@ -119,8 +123,8 @@ class Tender(BaseModel):
 
 
 class Partner(BaseModel):
-    title = models.CharField(max_length=255)
-    content = RichTextUploadingField()
+    title = models.CharField(_('Title'), max_length=255)
+    content = RichTextUploadingField(_('Content'))
     logo = models.ImageField(_('Logo'), upload_to='partner_logos/')
 
     class Meta:
@@ -132,6 +136,21 @@ class Partner(BaseModel):
 
     def __repr__(self):
         return f'<Partner (title={self.title})>'
+
+
+class Result(BaseModel):
+    title = models.CharField(_('Title'), max_length=255)
+    content = RichTextUploadingField(_('Content'))
+
+    class Meta:
+        verbose_name = _('Result')
+        verbose_name_plural = _('Result')
+
+    def __str__(self):
+        return self.title
+
+    def __repr__(self):
+        return f'<Result (title={self.title})>'
 
 
 class EditableContent(BaseModel):
