@@ -2,7 +2,7 @@ from django import forms
 from modeltranslation.admin import TranslationAdmin, admin
 
 from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, EditableContent, FormRequest, Partner, \
-    SliderImage, StaticData, Banner
+    SliderImage, StaticData, Banner, Result
 
 
 @admin.register(News)
@@ -48,6 +48,13 @@ class GalleryItemAdmin(TranslationAdmin):
 
 @admin.register(Partner)
 class PartnerAdmin(TranslationAdmin):
+    list_display = ('title', 'created_at')
+    list_filter = ('created_at',)
+    search_fields = ('title',)
+
+
+@admin.register(Result)
+class ResultAdmin(TranslationAdmin):
     list_display = ('title', 'created_at')
     list_filter = ('created_at',)
     search_fields = ('title',)
