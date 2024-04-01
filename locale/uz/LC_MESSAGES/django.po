@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-17 20:39+0500\n"
+"POT-Creation-Date: 2024-04-01 17:00+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,35 +18,36 @@ msgstr ""
 "$Project-Id-Version: PACKAGE VERSION\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: .\debseuz\settings.py:140
+#: .\debseuz\settings.py:142
 msgid "Uzbek"
 msgstr ""
 
-#: .\debseuz\settings.py:141
+#: .\debseuz\settings.py:143
 msgid "English"
 msgstr ""
 
-#: .\main\models.py:13 .\main\models.py:61 .\main\models.py:78
-#: .\main\models.py:106 .\main\models.py:139 .\main\models.py:155
-#: .\main\models.py:189
+#: .\main\models.py:14 .\main\models.py:65 .\main\models.py:82
+#: .\main\models.py:110 .\main\models.py:126 .\main\models.py:142
+#: .\main\models.py:158 .\main\models.py:174 .\main\models.py:208
 msgid "Title"
 msgstr ""
 
-#: .\main\models.py:14 .\main\models.py:43 .\main\models.py:62
-#: .\main\models.py:79 .\main\models.py:107 .\main\models.py:140
+#: .\main\models.py:15 .\main\models.py:47 .\main\models.py:66
+#: .\main\models.py:83 .\main\models.py:111 .\main\models.py:127
+#: .\main\models.py:143 .\main\models.py:159
 msgid "Content"
 msgstr ""
 
-#: .\main\models.py:15 .\main\models.py:63
+#: .\main\models.py:16 .\main\models.py:67
 msgid "Main Picture"
 msgstr ""
 
-#: .\main\models.py:16
+#: .\main\models.py:17
 msgid "Views"
 msgstr ""
 
-#: .\main\models.py:19 .\main\models.py:20 .\templates\chunks\footer.html:33
-#: .\templates\chunks\navbar.html:34 .\templates\pages\index.html:54
+#: .\main\models.py:20 .\main\models.py:21 .\templates\chunks\footer.html:33
+#: .\templates\chunks\navbar.html:36 .\templates\pages\index.html:54
 #: .\templates\pages\news\news_detail.html:13
 #: .\templates\pages\news\news_detail.html:18
 #: .\templates\pages\news\news_list.html:14
@@ -54,37 +55,38 @@ msgstr ""
 msgid "News"
 msgstr ""
 
-#: .\main\models.py:41 .\main\models.py:171 .\main\models.py:205
+#: .\main\models.py:45 .\main\models.py:190 .\main\models.py:224
+#: .\main\models.py:240
 msgid "Name"
 msgstr ""
 
-#: .\main\models.py:42 .\main\models.py:172 .\templates\chunks\footer.html:18
+#: .\main\models.py:46 .\main\models.py:191 .\templates\chunks\footer.html:18
 #: .\templates\pages\contact.html:74
 msgid "Email"
 msgstr ""
 
-#: .\main\models.py:44
+#: .\main\models.py:48
 msgid "Content Type"
 msgstr ""
 
-#: .\main\models.py:45
+#: .\main\models.py:49
 msgid "Object ID"
 msgstr ""
 
-#: .\main\models.py:49
+#: .\main\models.py:53
 msgid "Comment"
 msgstr ""
 
-#: .\main\models.py:50 .\templates\pages\news\chunks\comments-list.html:3
+#: .\main\models.py:54 .\templates\pages\news\chunks\comments-list.html:3
 msgid "Comments"
 msgstr ""
 
-#: .\main\models.py:66 .\templates\pages\activities\activity-detail.html:22
+#: .\main\models.py:70 .\templates\pages\activities\activity-detail.html:22
 msgid "Activity"
 msgstr ""
 
-#: .\main\models.py:67 .\templates\chunks\footer.html:37
-#: .\templates\chunks\navbar.html:38
+#: .\main\models.py:71 .\templates\chunks\footer.html:37
+#: .\templates\chunks\navbar.html:40
 #: .\templates\pages\activities\activities-list.html:14
 #: .\templates\pages\activities\activities-list.html:19
 #: .\templates\pages\activities\activity-detail.html:14
@@ -93,20 +95,20 @@ msgstr ""
 msgid "Activities"
 msgstr ""
 
-#: .\main\models.py:80 .\main\models.py:190
+#: .\main\models.py:84 .\main\models.py:209
 msgid "Description"
 msgstr ""
 
-#: .\main\models.py:81
+#: .\main\models.py:85
 msgid "Author"
 msgstr ""
 
-#: .\main\models.py:84 .\templates\pages\meetings\meeting-detail.html:21
+#: .\main\models.py:88 .\templates\pages\meetings\meeting-detail.html:21
 msgid "Meeting"
 msgstr ""
 
-#: .\main\models.py:85 .\templates\chunks\footer.html:41
-#: .\templates\chunks\navbar.html:42 .\templates\pages\index.html:94
+#: .\main\models.py:89 .\templates\chunks\footer.html:41
+#: .\templates\chunks\navbar.html:44 .\templates\pages\index.html:94
 #: .\templates\pages\meetings\meeting-detail.html:14
 #: .\templates\pages\meetings\meeting-detail.html:19
 #: .\templates\pages\meetings\meetings-list.html:14
@@ -114,12 +116,12 @@ msgstr ""
 msgid "Meetings"
 msgstr ""
 
-#: .\main\models.py:110 .\templates\pages\tenders\tender-detail.html:21
+#: .\main\models.py:114 .\templates\pages\tenders\tender-detail.html:21
 msgid "Tender"
 msgstr ""
 
-#: .\main\models.py:111 .\templates\chunks\footer.html:45
-#: .\templates\chunks\navbar.html:46 .\templates\pages\index.html:114
+#: .\main\models.py:115 .\templates\chunks\footer.html:45
+#: .\templates\chunks\navbar.html:48 .\templates\pages\index.html:114
 #: .\templates\pages\tenders\tender-detail.html:14
 #: .\templates\pages\tenders\tender-detail.html:19
 #: .\templates\pages\tenders\tenders-list.html:14
@@ -127,80 +129,96 @@ msgstr ""
 msgid "Tenders"
 msgstr ""
 
-#: .\main\models.py:124
+#: .\main\models.py:128
 msgid "Logo"
 msgstr ""
 
-#: .\main\models.py:127
+#: .\main\models.py:131
 msgid "Partner"
 msgstr ""
 
-#: .\main\models.py:128 .\templates\chunks\footer.html:49
-#: .\templates\chunks\navbar.html:50 .\templates\pages\index.html:132
+#: .\main\models.py:132 .\templates\chunks\footer.html:49
+#: .\templates\chunks\navbar.html:52 .\templates\pages\index.html:132
 #: .\templates\pages\partners.html:13 .\templates\pages\partners.html:18
 msgid "Partners"
 msgstr ""
 
-#: .\main\models.py:138
+#: .\main\models.py:146 .\main\models.py:147
+msgid "Result"
+msgstr ""
+
+#: .\main\models.py:157
 msgid "Identifier"
 msgstr ""
 
-#: .\main\models.py:143 .\main\models.py:144
+#: .\main\models.py:162 .\main\models.py:163
 msgid "Editable Content"
 msgstr ""
 
-#: .\main\models.py:156 .\main\models.py:191
+#: .\main\models.py:175 .\main\models.py:210
 msgid "Picture"
 msgstr ""
 
-#: .\main\models.py:159
+#: .\main\models.py:178
 msgid "Gallery Item"
 msgstr ""
 
-#: .\main\models.py:160
+#: .\main\models.py:179
 msgid "Gallery Items"
 msgstr ""
 
-#: .\main\models.py:173 .\templates\pages\contact.html:48
+#: .\main\models.py:192 .\templates\pages\contact.html:48
 #: .\templates\pages\contact.html:50
 msgid "Subject"
 msgstr ""
 
-#: .\main\models.py:174 .\templates\pages\contact.html:53
+#: .\main\models.py:193 .\templates\pages\contact.html:53
 #: .\templates\pages\contact.html:55
 msgid "Message"
 msgstr ""
 
-#: .\main\models.py:177
+#: .\main\models.py:196
 msgid "Form Request"
 msgstr ""
 
-#: .\main\models.py:178
+#: .\main\models.py:197
 msgid "Form Requests"
 msgstr ""
 
-#: .\main\models.py:194
+#: .\main\models.py:213
 msgid "Slider Image"
 msgstr ""
 
-#: .\main\models.py:195
+#: .\main\models.py:214
 msgid "Slider Images"
 msgstr ""
 
-#: .\main\models.py:206
+#: .\main\models.py:225 .\main\models.py:241
 msgid "Key"
 msgstr ""
 
-#: .\main\models.py:207
+#: .\main\models.py:226
 msgid "Value"
 msgstr ""
 
-#: .\main\models.py:210
+#: .\main\models.py:229
 msgid "Static Data entry"
 msgstr ""
 
-#: .\main\models.py:211
+#: .\main\models.py:230
 msgid "Static Data entries"
+msgstr ""
+
+#: .\main\models.py:242
+msgid "Image"
+msgstr ""
+
+#: .\main\models.py:245
+msgid "Banner"
+msgstr ""
+
+#: .\main\models.py:246
+msgid "Banners"
 msgstr ""
 
 #: .\templates\base.html:10
@@ -215,7 +233,7 @@ msgstr ""
 msgid "Website links"
 msgstr ""
 
-#: .\templates\chunks\footer.html:29 .\templates\chunks\navbar.html:30
+#: .\templates\chunks\footer.html:29 .\templates\chunks\navbar.html:32
 #: .\templates\pages\about-us.html:13 .\templates\pages\about-us.html:18
 msgid "Project"
 msgstr ""
@@ -228,13 +246,18 @@ msgstr ""
 msgid "All Rights Reserved"
 msgstr ""
 
-#: .\templates\chunks\navbar.html:54
+#: .\templates\chunks\navbar.html:56
 msgid "Contact"
-msgstr "Kontakt"
+msgstr ""
 
-#: .\templates\chunks\navbar.html:58 .\templates\pages\results.html:13
+#: .\templates\chunks\navbar.html:60 .\templates\pages\results.html:13
 #: .\templates\pages\results.html:18
 msgid "Results"
+msgstr ""
+
+#: .\templates\chunks\navbar.html:64 .\templates\pages\training-center.html:13
+#: .\templates\pages\training-center.html:18
+msgid "Training center"
 msgstr ""
 
 #: .\templates\chunks\search_bar.html:5
@@ -252,6 +275,7 @@ msgstr ""
 #: .\templates\pages\results.html:16
 #: .\templates\pages\tenders\tender-detail.html:17
 #: .\templates\pages\tenders\tenders-list.html:17
+#: .\templates\pages\training-center.html:16
 msgid "Home"
 msgstr ""
 
@@ -352,35 +376,3 @@ msgstr ""
 #: .\templates\pages\news\news_detail.html:92
 msgid "Telegram"
 msgstr ""
-
-#~ msgid ""
-#~ "\n"
-#~ "                        This project has been funded with support from "
-#~ "the European Commission.\n"
-#~ "                        This project website reflects the views only of "
-#~ "the author, and the Commission\n"
-#~ "                        cannot be held responsible for any use which may "
-#~ "be made of the information\n"
-#~ "                        contained therein. Capacity-Building projects in "
-#~ "the field of Higher Education.\n"
-#~ "                        Project number: 609564-EPP-1-2019-1-EL-EPPKA2-"
-#~ "CBHE-JP\n"
-#~ "                    "
-#~ msgstr ""
-
-#~ msgid "Our websites"
-#~ msgstr ""
-
-#~ msgid "The previous design of the project website"
-#~ msgstr ""
-
-#~ msgid "Online educational platform of the project"
-#~ msgstr ""
-
-#~ msgid "Mechatronics Society website"
-#~ msgstr ""
-
-#, fuzzy
-#~| msgid "Contact"
-#~ msgid "oct"
-#~ msgstr "Kontakt"
