@@ -206,6 +206,11 @@ nav.pagination-container .pagination {
     @include mixins.animated-link-underline-left;
   }
 
+  &.accordion-editor .iframe-container {
+    display: flex;
+    justify-content: center;
+  }
+
   &:not(.accordion-editor) {
     .iframe-container {
       margin: 10px 0;

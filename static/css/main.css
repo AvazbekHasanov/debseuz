@@ -238,6 +238,10 @@ nav.pagination-container .pagination li.page-item.disabled a.page-link {
 .editor a:hover::after {
   width: 100%;
 }
+.editor.accordion-editor .iframe-container {
+  display: flex;
+  justify-content: center;
+}
 .editor:not(.accordion-editor) .iframe-container {
   margin: 10px 0;
   position: relative;
