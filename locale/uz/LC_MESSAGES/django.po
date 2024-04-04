@@ -2,8 +2,6 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
@@ -30,21 +28,21 @@ msgstr ""
 #: .\main\models.py:110 .\main\models.py:126 .\main\models.py:142
 #: .\main\models.py:158 .\main\models.py:174 .\main\models.py:208
 msgid "Title"
-msgstr ""
+msgstr "Sarlavha"
 
 #: .\main\models.py:15 .\main\models.py:47 .\main\models.py:66
 #: .\main\models.py:83 .\main\models.py:111 .\main\models.py:127
 #: .\main\models.py:143 .\main\models.py:159
 msgid "Content"
-msgstr ""
+msgstr "Kontent"
 
 #: .\main\models.py:16 .\main\models.py:67
 msgid "Main Picture"
-msgstr ""
+msgstr "Asosiy rasm"
 
 #: .\main\models.py:17
 msgid "Views"
-msgstr ""
+msgstr "Ko'rishlar"
 
 #: .\main\models.py:20 .\main\models.py:21 .\templates\chunks\footer.html:33
 #: .\templates\chunks\navbar.html:36 .\templates\pages\index.html:54
@@ -53,37 +51,37 @@ msgstr ""
 #: .\templates\pages\news\news_list.html:14
 #: .\templates\pages\news\news_list.html:19
 msgid "News"
-msgstr ""
+msgstr "Yangiliklar"
 
 #: .\main\models.py:45 .\main\models.py:190 .\main\models.py:224
 #: .\main\models.py:240
 msgid "Name"
-msgstr ""
+msgstr "Nomi"
 
 #: .\main\models.py:46 .\main\models.py:191 .\templates\chunks\footer.html:18
 #: .\templates\pages\contact.html:74
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 #: .\main\models.py:48
 msgid "Content Type"
-msgstr ""
+msgstr "Kontent turi"
 
 #: .\main\models.py:49
 msgid "Object ID"
-msgstr ""
+msgstr "Obyekt ID"
 
 #: .\main\models.py:53
 msgid "Comment"
-msgstr ""
+msgstr "Kommentariy"
 
 #: .\main\models.py:54 .\templates\pages\news\chunks\comments-list.html:3
 msgid "Comments"
-msgstr ""
+msgstr "Kommentariylar"
 
 #: .\main\models.py:70 .\templates\pages\activities\activity-detail.html:22
 msgid "Activity"
-msgstr ""
+msgstr "Faoliyat"
 
 #: .\main\models.py:71 .\templates\chunks\footer.html:37
 #: .\templates\chunks\navbar.html:40
@@ -93,19 +91,19 @@ msgstr ""
 #: .\templates\pages\activities\activity-detail.html:20
 #: .\templates\pages\index.html:71
 msgid "Activities"
-msgstr ""
+msgstr "Faoliyat"
 
 #: .\main\models.py:84 .\main\models.py:209
 msgid "Description"
-msgstr ""
+msgstr "Izoh"
 
 #: .\main\models.py:85
 msgid "Author"
-msgstr ""
+msgstr "Avtor"
 
 #: .\main\models.py:88 .\templates\pages\meetings\meeting-detail.html:21
 msgid "Meeting"
-msgstr ""
+msgstr "Uchrashuv"
 
 #: .\main\models.py:89 .\templates\chunks\footer.html:41
 #: .\templates\chunks\navbar.html:44 .\templates\pages\index.html:94
@@ -114,11 +112,11 @@ msgstr ""
 #: .\templates\pages\meetings\meetings-list.html:14
 #: .\templates\pages\meetings\meetings-list.html:19
 msgid "Meetings"
-msgstr ""
+msgstr "Uchrashuvlar"
 
 #: .\main\models.py:114 .\templates\pages\tenders\tender-detail.html:21
 msgid "Tender"
-msgstr ""
+msgstr "Tender"
 
 #: .\main\models.py:115 .\templates\chunks\footer.html:45
 #: .\templates\chunks\navbar.html:48 .\templates\pages\index.html:114
@@ -127,120 +125,120 @@ msgstr ""
 #: .\templates\pages\tenders\tenders-list.html:14
 #: .\templates\pages\tenders\tenders-list.html:19
 msgid "Tenders"
-msgstr ""
+msgstr "Tenderlar"
 
 #: .\main\models.py:128
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 #: .\main\models.py:131
 msgid "Partner"
-msgstr ""
+msgstr "Hamkor"
 
 #: .\main\models.py:132 .\templates\chunks\footer.html:49
 #: .\templates\chunks\navbar.html:52 .\templates\pages\index.html:132
 #: .\templates\pages\partners.html:13 .\templates\pages\partners.html:18
 msgid "Partners"
-msgstr ""
+msgstr "Hamkorlar"
 
 #: .\main\models.py:146 .\main\models.py:147
 msgid "Result"
-msgstr ""
+msgstr "Natija"
 
 #: .\main\models.py:157
 msgid "Identifier"
-msgstr ""
+msgstr "Identifikator"
 
 #: .\main\models.py:162 .\main\models.py:163
 msgid "Editable Content"
-msgstr ""
+msgstr "O'zgaruvchan kontent"
 
 #: .\main\models.py:175 .\main\models.py:210
 msgid "Picture"
-msgstr ""
+msgstr "Rasm"
 
 #: .\main\models.py:178
 msgid "Gallery Item"
-msgstr ""
+msgstr "Galereya ma'lumoti"
 
 #: .\main\models.py:179
 msgid "Gallery Items"
-msgstr ""
+msgstr "Galereya ma'lumotlari"
 
 #: .\main\models.py:192 .\templates\pages\contact.html:48
 #: .\templates\pages\contact.html:50
 msgid "Subject"
-msgstr ""
+msgstr "Subyekt"
 
 #: .\main\models.py:193 .\templates\pages\contact.html:53
 #: .\templates\pages\contact.html:55
 msgid "Message"
-msgstr ""
+msgstr "Xabar"
 
 #: .\main\models.py:196
 msgid "Form Request"
-msgstr ""
+msgstr "So'rov shakli"
 
 #: .\main\models.py:197
 msgid "Form Requests"
-msgstr ""
+msgstr "So'rov shakllari"
 
 #: .\main\models.py:213
 msgid "Slider Image"
-msgstr ""
+msgstr "Slayder rasm"
 
 #: .\main\models.py:214
 msgid "Slider Images"
-msgstr ""
+msgstr "Slayder rasmlar"
 
 #: .\main\models.py:225 .\main\models.py:241
 msgid "Key"
-msgstr ""
+msgstr "Kalit"
 
 #: .\main\models.py:226
 msgid "Value"
-msgstr ""
+msgstr "Qiymat"
 
 #: .\main\models.py:229
 msgid "Static Data entry"
-msgstr ""
+msgstr "Statik ma'lumot kiritish"
 
 #: .\main\models.py:230
 msgid "Static Data entries"
-msgstr ""
+msgstr "Statik ma'lumot kiritishlar"
 
 #: .\main\models.py:242
 msgid "Image"
-msgstr ""
+msgstr "Rasm"
 
 #: .\main\models.py:245
 msgid "Banner"
-msgstr ""
+msgstr "Banner"
 
 #: .\main\models.py:246
 msgid "Banners"
-msgstr ""
+msgstr "Bannerlar"
 
 #: .\templates\base.html:10
 msgid "DEBSEUz"
-msgstr ""
+msgstr "DEBSEUz"
 
 #: .\templates\chunks\footer.html:14 .\templates\pages\contact.html:79
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: .\templates\chunks\footer.html:24
 msgid "Website links"
-msgstr ""
+msgstr "Websayt gavolalari"
 
 #: .\templates\chunks\footer.html:29 .\templates\chunks\navbar.html:32
 #: .\templates\pages\about-us.html:13 .\templates\pages\about-us.html:18
 msgid "Project"
-msgstr ""
+msgstr "Loyiha"
 
 #: .\templates\chunks\footer.html:104
 msgid "Copyright"
-msgstr ""
+msgstr "Ko'chirma"
 
 #: .\templates\chunks\footer.html:106
 msgid "All Rights Reserved"
@@ -248,21 +246,21 @@ msgstr ""
 
 #: .\templates\chunks\navbar.html:56
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #: .\templates\chunks\navbar.html:60 .\templates\pages\results.html:13
 #: .\templates\pages\results.html:18
 msgid "Results"
-msgstr ""
+msgstr "Natijalar"
 
 #: .\templates\chunks\navbar.html:64 .\templates\pages\training-center.html:13
 #: .\templates\pages\training-center.html:18
 msgid "Training center"
-msgstr ""
+msgstr "Trening markaz"
 
 #: .\templates\chunks\search_bar.html:5
 msgid "Search"
-msgstr ""
+msgstr "Qidiruv"
 
 #: .\templates\pages\about-us.html:16
 #: .\templates\pages\activities\activities-list.html:17
@@ -277,102 +275,101 @@ msgstr ""
 #: .\templates\pages\tenders\tenders-list.html:17
 #: .\templates\pages\training-center.html:16
 msgid "Home"
-msgstr ""
+msgstr "Uy"
 
 #: .\templates\pages\activities\chunks\activity-preview.html:12
 #: .\templates\pages\meetings\meeting-preview.html:20
 #: .\templates\pages\news\chunks\article-preview.html:23
 #: .\templates\pages\tenders\tender-preview.html:17
 msgid "More"
-msgstr ""
+msgstr "Yana"
 
 #: .\templates\pages\contact.html:14 .\templates\pages\contact.html:19
-#, fuzzy
 #| msgid "Contact"
 msgid "Contact Us"
-msgstr "Kontakt"
+msgstr "Bizga bog'laning"
 
 #: .\templates\pages\contact.html:33 .\templates\pages\contact.html:34
 #: .\templates\pages\news\chunks\comment-form.html:15
 #: .\templates\pages\news\chunks\comment-form.html:16
 msgid "Your Name"
-msgstr ""
+msgstr "Ismingiz"
 
 #: .\templates\pages\contact.html:41
 #: .\templates\pages\news\chunks\comment-form.html:23
 msgid "Your email"
-msgstr ""
+msgstr "Email manzilingiz"
 
 #: .\templates\pages\contact.html:60
 msgid "Send Message"
-msgstr ""
+msgstr "Xabar jo'natish"
 
 #: .\templates\pages\contact.html:72
 msgid "Say Hello"
-msgstr ""
+msgstr "Salom aytish"
 
 #: .\templates\pages\contact.html:90
 msgid "Social networks"
-msgstr ""
+msgstr "Ijtimoiy tarmoqlar"
 
 #: .\templates\pages\gallery\gallery.html:14
 #: .\templates\pages\gallery\gallery.html:19 .\templates\pages\index.html:147
 msgid "Gallery"
-msgstr ""
+msgstr "Galereya"
 
 #: .\templates\pages\index.html:63
 msgid "View all news"
-msgstr ""
+msgstr "Barcha yangiliklarni ko'rish"
 
 #: .\templates\pages\index.html:85
 msgid "View all activities"
-msgstr ""
+msgstr "Barcha faoliyatlarni ko'rish"
 
 #: .\templates\pages\index.html:105
 msgid "View all meetings"
-msgstr ""
+msgstr "Barcha uchrashuvlarni ko'rish"
 
 #: .\templates\pages\index.html:124
 msgid "View all tenders"
-msgstr ""
+msgstr "Barcha tenderlarni ko'rish"
 
 #: .\templates\pages\index.html:157
 msgid "View whole gallery"
-msgstr ""
+msgstr "Butun galereyanii ko'rish"
 
 #: .\templates\pages\news\chunks\comment-form.html:4
 msgid "Post a comment"
-msgstr ""
+msgstr "Kommentariy qoldirish"
 
 #: .\templates\pages\news\chunks\comment-form.html:6
 msgid "Your email address will not be published. Required fields are marked *"
-msgstr ""
+msgstr "Sizning email hech qayerda chop qilinmaydi. Talab qilingan sohala * bilan belgilangan"
 
 #: .\templates\pages\news\chunks\comment-form.html:28
 #: .\templates\pages\news\chunks\comment-form.html:30
 msgid "Your comment"
-msgstr ""
+msgstr "Sizning kommentariyingiz"
 
 #: .\templates\pages\news\chunks\comment-form.html:34
 msgid "Send comment"
-msgstr ""
+msgstr "Kommentariy qoldiring"
 
 #: .\templates\pages\news\news_detail.html:20
 msgid "Article"
-msgstr ""
+msgstr "Maqola"
 
 #: .\templates\pages\news\news_detail.html:89
 msgid "Facebook"
-msgstr ""
+msgstr "Facebook"
 
 #: .\templates\pages\news\news_detail.html:90
 msgid "Youtube"
-msgstr ""
+msgstr "Youtube"
 
 #: .\templates\pages\news\news_detail.html:91
 msgid "Instagram"
-msgstr ""
+msgstr "Instagram"
 
 #: .\templates\pages\news\news_detail.html:92
 msgid "Telegram"
-msgstr ""
+msgstr "Telegram"
