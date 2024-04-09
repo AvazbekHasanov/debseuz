@@ -6,7 +6,13 @@ import sys
 
 def main():
     """Run administrative tasks."""
-    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'debseuz.settings')
+    try:
+        from debseuz import local_settings
+        module = 'debseuz.local_settings'
+    except ImportError:
+        module = 'debseuz.settings'
+
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', module)
     try:
         from django.core.management import execute_from_command_line
     except ImportError as exc:
