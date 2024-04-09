@@ -5,3 +5,4 @@ media
 static/temp-images
 run/
 debseuz/.env
+debseuz/local_settings.py
