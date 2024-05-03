@@ -85,6 +85,7 @@ class Meeting(BaseModel):
     content = RichTextUploadingField(_("Content"))
     description = models.TextField(_("Description"), max_length=510, blank=True, null=True)
     author = models.CharField(_("Author"), max_length=255)
+    date = models.DateField(_('Date'))
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Meeting")
@@ -111,6 +112,7 @@ class Meeting(BaseModel):
 class Tender(BaseModel):
     title = models.CharField(_("Title"), max_length=255)
     content = RichTextUploadingField(_("Content"))
+    date = models.DateField(_('Date'))
 
     class Meta(BaseModel.Meta):
         verbose_name = _("Tender")

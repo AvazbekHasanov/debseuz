@@ -27,15 +27,15 @@ class CommentAdmin(admin.ModelAdmin):
 
 @admin.register(Meeting)
 class MeetingAdmin(TranslationAdmin):
-    list_display = ('title', 'author', 'created_at')
-    list_filter = ('created_at', 'author')
+    list_display = ('title', 'author', 'date')
+    list_filter = ('date', 'author')
     search_fields = ('title', 'author')
 
 
 @admin.register(Tender)
 class TenderAdmin(TranslationAdmin):
-    list_display = ('title', 'created_at')
-    list_filter = ('created_at',)
+    list_display = ('title', 'date')
+    list_filter = ('date',)
     search_fields = ('title',)
 
 
