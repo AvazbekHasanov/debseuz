@@ -3,6 +3,7 @@ from django.contrib.contenttypes.fields import GenericForeignKey
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
 from django.urls import reverse
+from django.utils import timezone
 from django.utils.text import slugify
 
 from main.base_model import BaseModel
@@ -15,6 +16,7 @@ class News(BaseModel):
     content = RichTextUploadingField(_("Content"))
     main_picture = models.ImageField(_("Main Picture"), upload_to='news/')
     views = models.IntegerField(_("Views"), default=0)
+    date = models.DateField(_('Date'))
 
     class Meta(BaseModel.Meta):
         verbose_name = _("News")

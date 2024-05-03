@@ -7,8 +7,8 @@ from main.models import News, Comment, Activity, Meeting, Tender, GalleryItem, E
 
 @admin.register(News)
 class NewsAdmin(TranslationAdmin):
-    list_display = ('title', 'views', 'created_at')
-    list_filter = ('created_at',)
+    list_display = ('title', 'views', 'date')
+    list_filter = ('date',)
 
 
 @admin.register(Activity)
