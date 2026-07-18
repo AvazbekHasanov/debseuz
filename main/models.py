@@ -130,10 +130,12 @@ class Partner(BaseModel):
     title = models.CharField(_('Title'), max_length=255)
     content = RichTextUploadingField(_('Content'))
     logo = models.ImageField(_('Logo'), upload_to='partner_logos/')
+    sort_order = models.PositiveIntegerField(_('Sort Order'), default=0, help_text=_('Lower numbers appear first'))
 
     class Meta:
         verbose_name = _('Partner')
         verbose_name_plural = _('Partners')
+        ordering = ['sort_order', 'title']
 
     def __str__(self):
         return self.title

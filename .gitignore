@@ -1,8 +1,8 @@
 .idea
 *.sqlite3
-venv
+#venv
 media
 static/temp-images
-run/
+#run/
 debseuz/.env
 debseuz/local_settings.py

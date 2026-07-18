@@ -1,0 +1,26 @@
+[0;1;32m●[0m debseuz_gunicorn.service - gunicorn daemon
+     Loaded: [0;1;31merror[0m (Reason: Unit debseuz_gunicorn.service failed to load properly, please adjust/correct and reload service manager: Invalid argument)
+     Active: [0;1;32mactive (running)[0m since Mon 2026-07-06 14:34:14 EEST; 47min ago
+   Main PID: 268 (gunicorn)
+     CGroup: /system.slice/debseuz_gunicorn.service
+             ├─268 /home/debseuz/debseuz/venv/bin/python /home/debseuz/debseuz/venv/bin/gunicorn --access-logfile - --workers 2 --bind unix:/home/debseuz/debseuz/gunicorn.sock debseuz.wsgi:application
+             ├─286 /home/debseuz/debseuz/venv/bin/python /home/debseuz/debseuz/venv/bin/gunicorn --access-logfile - --workers 2 --bind unix:/home/debseuz/debseuz/gunicorn.sock debseuz.wsgi:application
+             └─288 /home/debseuz/debseuz/venv/bin/python /home/debseuz/debseuz/venv/bin/gunicorn --access-logfile - --workers 2 --bind unix:/home/debseuz/debseuz/gunicorn.sock debseuz.wsgi:application
+
+Jul 06 15:14:15 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:14:15 +0000] "POST /en/news/1/comment/ HTTP/1.0" 302 0 "https://debse.uz/en/news/1/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 CCleaner/130.0.0.0"
+Jul 06 15:14:21 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:14:21 +0000] "GET /en/news/1/ HTTP/1.0" 200 41764332 "https://debse.uz/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 CCleaner/130.0.0.0"
+Jul 06 15:16:08 vps63634.hyperhost.name gunicorn[286]:  - - [06/Jul/2026:12:16:08 +0000] "GET / HTTP/1.0" 302 0 "https://debse.uz/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+Jul 06 15:16:09 vps63634.hyperhost.name gunicorn[286]:  - - [06/Jul/2026:12:16:09 +0000] "GET /en/ HTTP/1.0" 200 42778 "https://debse.uz/en/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+Jul 06 15:17:04 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:17:04 +0000] "GET /en/activities/?page=588 HTTP/1.0" 200 15932 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)"
+Jul 06 15:19:26 vps63634.hyperhost.name gunicorn[286]:  - - [06/Jul/2026:12:19:26 +0000] "GET /en/news/1/ HTTP/1.0" 200 41764332 "https://debse.uz/en/news/1/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+Jul 06 15:20:05 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:20:05 +0000] "POST /en/news/1/comment/ HTTP/1.0" 302 0 "https://debse.uz/en/news/1/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+Jul 06 15:20:11 vps63634.hyperhost.name gunicorn[286]:  - - [06/Jul/2026:12:20:11 +0000] "GET /en/news/1/ HTTP/1.0" 200 41764933 "https://debse.uz/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+Jul 06 15:20:13 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:20:13 +0000] "GET /uz/news/?page=110 HTTP/1.0" 200 17054 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)"
+Jul 06 15:20:29 vps63634.hyperhost.name gunicorn[288]:  - - [06/Jul/2026:12:20:29 +0000] "GET /uz/news/30/ HTTP/1.0" 200 16136 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Brave Chrome/78.0.3904.70 Safari/537.36"
+Jul 06 14:34:05 vps63634.hyperhost.name systemd[1]: Stopping gunicorn daemon...
+Jul 06 14:34:06 vps63634.hyperhost.name systemd[1]: debseuz_gunicorn.service: Deactivated successfully.
+Jul 06 14:34:06 vps63634.hyperhost.name systemd[1]: Stopped gunicorn daemon.
+Jul 06 14:34:14 vps63634.hyperhost.name systemd[1]: Started gunicorn daemon.
+Jul 06 15:21:38 vps63634.hyperhost.name systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185m/etc/systemd/system/debseuz_gunicorn.service:9: String is not UTF-8 clean, ignoring assignment: ExecStart=/home/debseuz/debseuz/venv/bin/gunicorn --access-logfile - �--error-logfile - --capture-output��--workers 2 --bind unix:/home/debseuz/debseuz/gunicorn.sock debseuz.wsgi:application[0m
+Jul 06 15:21:38 vps63634.hyperhost.name systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mdebseuz_gunicorn.service: Current command vanished from the unit file, execution of the command list won't be resumed.[0m
+Jul 06 15:21:38 vps63634.hyperhost.name systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185m/etc/systemd/system/debseuz_gunicorn.service:9: String is not UTF-8 clean, ignoring assignment: ExecStart=/home/debseuz/debseuz/venv/bin/gunicorn --access-logfile - �--error-logfile - --capture-output��--workers 2 --bind unix:/home/debseuz/debseuz/gunicorn.sock debseuz.wsgi:application[0m

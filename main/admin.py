@@ -48,9 +48,11 @@ class GalleryItemAdmin(TranslationAdmin):
 
 @admin.register(Partner)
 class PartnerAdmin(TranslationAdmin):
-    list_display = ('title', 'created_at')
+    list_display = ('title', 'sort_order', 'created_at')
     list_filter = ('created_at',)
     search_fields = ('title',)
+    list_editable = ('sort_order',)
+    ordering = ('sort_order', 'title')
 
 
 @admin.register(Result)

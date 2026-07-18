@@ -50,7 +50,7 @@ def training_center(request):
 
 def news_list(request):
     # Pass these variables into context, and pagination will be automatically generated
-    news = News.objects.all().order_by('-created_at')
+    news = News.objects.all().order_by('-date')
     current_page_number = int(request.GET.get("page", 1))
     page_obj, current_page_number = paginate_queryset(news, current_page_number, 6)
     context = {
@@ -112,7 +112,7 @@ def activity_detail(request, activity_id):
 # Meetings
 
 def meetings_list(request):
-    meetings = Meeting.objects.all().order_by('-created_at')
+    meetings = Meeting.objects.all().order_by('-date')
     current_page_number = int(request.GET.get("page", 1))
     page_obj, current_page_number = paginate_queryset(meetings, current_page_number, 6)
     context = {
@@ -133,7 +133,7 @@ def meeting_detail(request, meeting_id):
 # Tenders
 
 def tenders_list(request):
-    tenders = Tender.objects.all().order_by('-created_at')
+    tenders = Tender.objects.all().order_by('-date')
     current_page_number = int(request.GET.get("page", 1))
     page_obj, current_page_number = paginate_queryset(tenders, current_page_number, 6)
     context = {
@@ -153,7 +153,7 @@ def tender_detail(request, tender_id):
 
 # Partners
 def partners(request):
-    partners_list = Partner.objects.all().order_by('-created_at')
+    partners_list = Partner.objects.all().order_by('-sort_order')
     context = {
         'partners': partners_list
     }
